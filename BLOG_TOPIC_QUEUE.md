@@ -27,8 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-37. Appellate Law Marketing: Positioning a Specialized, High-Ticket Practice
-    - Don't overlap: boutique-law-firm-niche-seo-challenge
 38. Publishing in Legal and Industry Publications: Byline Placements That Build Credibility
     - Don't overlap: law-firm-thought-leadership-seo, eeat-law-firm-seo
 39. Client Portals: How Secure Portals Improve Client Experience and Retention
@@ -113,6 +111,7 @@ Topics from the July 8 queue that have a live post:
 - #34 Direct Mail for Law Firms: Where Print Still Outperforms Digital (direct-mail-for-law-firms, Nov 30)
 - #35 Market Segmentation for Law Firms: Beyond Geography (market-segmentation-law-firms, Dec 2)
 - #36 Privacy Policies, Cookie Consent and State Privacy Laws: The Legal Foundations of Your Firm's Website (law-firm-website-privacy-policy, Dec 4)
+- #37 Appellate Law Marketing: Positioning a Specialized, High-Ticket Practice (appellate-law-marketing, Dec 7)
 
 ## Retired (Do Not Write)
 
