@@ -27,7 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-42. Law Firm Mergers: Integrating Two Brands, Websites and Marketing Programs
 44. Law Firm Awards and Recognition: Which Accolades Actually Drive Business
     - Don't overlap: the-hidden-roi-of-legal-directories-why-last-touch-reporting-is-costing-law-firms-clients, findlaw-martindale-directory-listings
 45. Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures
@@ -108,6 +107,7 @@ Topics from the July 8 queue that have a live post:
 - #38 Publishing in Legal and Industry Publications: Byline Placements That Build Credibility (byline-articles-for-lawyers, Dec 9)
 - #39 Client Portals: How Secure Portals Improve Client Experience and Retention (law-firm-client-portal, Dec 11)
 - #40 Construction Law Marketing: Reaching Contractors, Subcontractors and Developers (construction-law-marketing, Dec 14)
+- #42 Law Firm Mergers: Integrating Two Brands, Websites and Marketing Programs (law-firm-merger-marketing, Dec 16)
 - #43 Expungement and Record Sealing: Marketing a High-Volume, Low-Fee Practice (expungement-lawyer-marketing, Dec 16)
 
 ## Retired (Do Not Write)
