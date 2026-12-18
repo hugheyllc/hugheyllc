@@ -27,8 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-44. Law Firm Awards and Recognition: Which Accolades Actually Drive Business
-    - Don't overlap: the-hidden-roi-of-legal-directories-why-last-touch-reporting-is-costing-law-firms-clients, findlaw-martindale-directory-listings
 45. Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures
     - Don't overlap: hiring-your-first-in-house-marketing-person-what-to-look-for, building-a-law-firm-marketing-team-structure-generalists-vs-
 46. TikTok and Short-Form Video for Law Firms: Reaching Younger Clients Without Hurting Your Brand
@@ -109,6 +107,7 @@ Topics from the July 8 queue that have a live post:
 - #40 Construction Law Marketing: Reaching Contractors, Subcontractors and Developers (construction-law-marketing, Dec 14)
 - #42 Law Firm Mergers: Integrating Two Brands, Websites and Marketing Programs (law-firm-merger-marketing, Dec 16)
 - #43 Expungement and Record Sealing: Marketing a High-Volume, Low-Fee Practice (expungement-lawyer-marketing, Dec 16)
+- #44 Law Firm Awards and Recognition: Which Accolades Actually Drive Business (law-firm-awards-marketing, Dec 18)
 
 ## Retired (Do Not Write)
 
