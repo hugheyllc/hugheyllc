@@ -27,8 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-45. Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures
-    - Don't overlap: hiring-your-first-in-house-marketing-person-what-to-look-for, building-a-law-firm-marketing-team-structure-generalists-vs-
 46. TikTok and Short-Form Video for Law Firms: Reaching Younger Clients Without Hurting Your Brand
     - Don't overlap: law-firm-video-marketing, law-firm-social-media-marketing
 47. Nonprofit and Tax-Exempt Organization Law: Marketing Professional Services to Mission-Driven Clients
@@ -108,6 +106,7 @@ Topics from the July 8 queue that have a live post:
 - #42 Law Firm Mergers: Integrating Two Brands, Websites and Marketing Programs (law-firm-merger-marketing, Dec 16)
 - #43 Expungement and Record Sealing: Marketing a High-Volume, Low-Fee Practice (expungement-lawyer-marketing, Dec 16)
 - #44 Law Firm Awards and Recognition: Which Accolades Actually Drive Business (law-firm-awards-marketing, Dec 18)
+- #45 Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures (law-firm-marketing-staff-compensation, Dec 21)
 
 ## Retired (Do Not Write)
 
