@@ -30,7 +30,7 @@ That profile points to a short list of practices where the fit can be strong:
 - **Immigration, landlord and tenant, and consumer protection**, where people search for plain answers to urgent questions.
 - **Employment law on the employee side**, where workers look up their rights before they look up a lawyer.
 
-It is a poor fit for practices whose buyers are general counsel, business owners or older adults making estate decisions. Those audiences are better reached through LinkedIn, referral relationships and search, as covered in this guide to [where law firm social media spending goes wrong](/blog/law-firm-social-media-marketing/). A segmentation exercise, like the one in the guide to [market segmentation for law firms](/blog/market-segmentation-law-firms/), should come before any platform decision.
+It is a poor fit for practices whose buyers are general counsel, business owners or older adults making estate decisions. Those audiences are better reached through LinkedIn, referral relationships and search, as covered in this guide to [where law firm social media spending goes wrong](/blog/law-firm-social-media-marketing/). A segmentation exercise should come before any platform decision.
 
 ## What Does TikTok Do Well for a Law Firm, and What Does It Not Do?
 
@@ -48,7 +48,7 @@ What it does not do well:
 - **Prove its own return.** Views say little about signed cases.
 - **Reach business buyers,** who rarely evaluate outside counsel on an entertainment app.
 
-The broader case for video, including longer formats and how they support search, is covered in the guide to [law firm video marketing](/blog/law-firm-video-marketing/) and the guide to [building a YouTube channel that gets watched](/blog/law-firm-youtube-strategy/).
+The broader case for video, including longer formats and how they support search, is covered in the guide to [law firm video marketing](/blog/law-firm-video-marketing/).
 
 ## Do Florida Bar Advertising Rules Apply to TikTok Videos?
 
@@ -94,9 +94,9 @@ Set a fixed trial, often six months, with a clear decision point at the end. The
 
 ## What About Platform Risk?
 
-A channel the firm does not own can change overnight. TikTok spent years under threat of a U.S. ban before a deal spinning off its U.S. operations into a new joint venture closed in January 2026, as [ABC News reported](https://abcnews.com/Business/tiktok-finalizes-deal-operating-us/story?id=129475609). Ownership changes, algorithm shifts and policy updates can all reduce reach without warning.
+A channel the firm does not own can change overnight. TikTok spent years under threat of a U.S. ban before a deal spinning off its U.S. operations into a new joint venture closed in January 2026. Ownership changes, algorithm shifts and policy updates can all reduce reach without warning.
 
-The practical answer is to treat TikTok as rented space: keep the original files, post to other platforms too and send viewers to assets the firm controls, such as its website. Paid campaigns also answer to each platform's own ad policies, a problem covered for Meta and Google in the guide to [why law firm ads get rejected](/blog/law-firm-ads-rejected/).
+The practical answer is to treat TikTok as rented space: keep the original files, post to other platforms too and send viewers to assets the firm controls, such as its website. Paid campaigns also answer to each platform's own ad policies, which can change at any time.
 
 ## Does TikTok Fit the Firm's Overall Marketing Plan?
 
