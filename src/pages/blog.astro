@@ -61,6 +61,7 @@ const itemListSchema = {
         <!-- Featured post -->
         {featured && (
           <a href={`/blog/${featured.id}/`} class="featured-card rx">
+            <div class="feat-body">
             <div class="feat-meta">
               <span class="feat-eyebrow">Latest</span>
               <time class="feat-date">
@@ -76,6 +77,10 @@ const itemListSchema = {
               ))}
             </div>
             <span class="feat-cta">Read article →</span>
+            </div>
+            <div class="feat-thumb">
+              <img src={featured.data.image ?? `/images/blog/${featured.id}.png`} alt={featured.data.title} decoding="async" width="1536" height="1024" />
+            </div>
           </a>
         )}
 
@@ -122,7 +127,6 @@ const itemListSchema = {
   <style>
     /* ── Featured card ───────────────────────────── */
     .featured-card {
-      display: block;
       background: var(--ink);
       color: var(--white);
       border-radius: 6px;
@@ -146,6 +150,31 @@ const itemListSchema = {
     .featured-card:hover {
       transform: translateY(-3px);
       box-shadow: 0 12px 48px rgba(0,0,0,0.28);
+    }
+
+    .featured-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .feat-thumb {
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .feat-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @media (max-width: 900px) {
+      .featured-card { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+      .feat-thumb { order: -1; aspect-ratio: 16 / 9; }
     }
 
     .feat-meta {
