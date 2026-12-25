@@ -27,7 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-47. Nonprofit and Tax-Exempt Organization Law: Marketing Professional Services to Mission-Driven Clients
 48. Marketing Compliance Training for Attorneys and Staff: Ethics Rules for Business Development
     - Don't overlap: florida-bar-law-firm-advertising-rules
 49. Document Automation for Client Communications: Faster Proposals, Engagement Letters and Follow-Ups
@@ -106,6 +105,7 @@ Topics from the July 8 queue that have a live post:
 - #44 Law Firm Awards and Recognition: Which Accolades Actually Drive Business (law-firm-awards-marketing, Dec 18)
 - #45 Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures (law-firm-marketing-staff-compensation, Dec 21)
 - #46 TikTok and Short-Form Video for Law Firms: Reaching Younger Clients Without Hurting Your Brand (tiktok-marketing-for-law-firms, Dec 23)
+- #47 Nonprofit and Tax-Exempt Organization Law: Marketing Professional Services to Mission-Driven Clients (nonprofit-law-firm-marketing, Dec 25)
 
 ## Retired (Do Not Write)
 
