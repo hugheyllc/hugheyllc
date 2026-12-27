@@ -67,7 +67,7 @@ Even when firms choose the right platform, implementation failures are common. A
 
 **No lifecycle stages.** If your CRM doesn't distinguish between a new lead, a consultation scheduled, a consultation completed, and a retained client, you can't segment, you can't report, and you can't run targeted campaigns to the right people at the right time.
 
-**Marketing metrics that don't connect to revenue.** Tracking clicks and form fills is the easy part. What most firms are missing is [conversion tracking that goes beyond surface-level analytics](/blog/advanced-conversion-tracking-law-firms/) — tying marketing spend to retained clients, not just leads generated.
+**Marketing metrics that don't connect to revenue.** Tracking clicks and form fills is the easy part. What most firms are missing is [conversion tracking that goes beyond surface-level analytics](/blog/law-firm-marketing-roi-tracking/) — tying marketing spend to retained clients, not just leads generated.
 
 ---
 
@@ -94,4 +94,4 @@ If your firm is ready to stop running marketing campaigns that produce data you 
 
 ---
 
-*Related: [Why Law Firms Lose Leads After Contact (And How to Fix It)](/blog/law-firm-lead-follow-up-conversion/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/)*
+*Related: [Why Law Firms Lose Leads After Contact (And How to Fix It)](/blog/law-firm-lead-follow-up-conversion/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/)*

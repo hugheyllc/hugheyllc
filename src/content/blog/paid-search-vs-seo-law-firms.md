@@ -44,7 +44,7 @@ Now apply your close rate. If you retain one in four qualified leads, your cost 
 
 For high-value practice areas, that math still works. A retained PI case with a six-figure settlement makes a $5,000 acquisition cost look reasonable. A $2,500 family law retainer does not.
 
-This is why **practice area economics have to drive your paid search budget**, not what a competitor is spending. If you want to think through how to calculate what you're actually spending to bring in a client across all channels, [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/) is worth your time.
+This is why **practice area economics have to drive your paid search budget**, not what a competitor is spending. If you want to think through how to calculate what you're actually spending to bring in a client across all channels, [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/) is worth your time.
 
 ## What Organic Actually Costs
 
@@ -86,4 +86,4 @@ The **Google Ads for law firms vs SEO** debate is a distraction. The real work i
 
 If you're running both channels with no clear allocation logic—or you've been told to pick one—it's worth having a direct conversation about the math. [Reach out here](/contact/) and we can look at what your numbers actually support.
 
-*Related: [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/) | [Practice Area Landing Pages That Convert (Not Just Rank)](/blog/law-firm-landing-pages-conversion/)*
+*Related: [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/) | [Practice Area Landing Pages That Convert (Not Just Rank)](/blog/law-firm-landing-pages-conversion/)*

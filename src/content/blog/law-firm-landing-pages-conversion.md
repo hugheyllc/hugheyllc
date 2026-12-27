@@ -87,13 +87,13 @@ A **campaign landing page** is purpose-built for a specific paid traffic source 
 
 If you're running paid campaigns without dedicated landing pages — sending ad clicks to your general practice area page or, worse, your homepage — you're paying for traffic and then handing it a dozen reasons to leave. That's a budget problem disguised as a traffic problem.
 
-For firms spending on personal injury marketing specifically, [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases/) addresses the full-funnel view, including how landing pages fit into paid and organic strategy together.
+For firms spending on personal injury marketing specifically, [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-tampa-bay/) addresses the full-funnel view, including how landing pages fit into paid and organic strategy together.
 
 ## The Measurement Question
 
 Once your practice area pages are built or rebuilt, you need to track what's actually happening. That means conversion tracking — not just pageviews. Form submissions, phone calls (with call tracking), and ultimately, how many of those contacts became retained clients.
 
-If you want a framework for calculating what each retained client actually costs you from organic search, [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/) walks through the math most firms skip.
+If you want a framework for calculating what each retained client actually costs you from organic search, [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/) walks through the math most firms skip.
 
 The firms that win at this aren't necessarily the ones with the best-looking pages. They're the ones who know what's working and double down on it.
 

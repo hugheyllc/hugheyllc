@@ -26,7 +26,7 @@ The payoff is twofold: better semantic understanding of your pages (supporting r
 
 ### LocalBusiness Schema on the Homepage
 
-Your homepage should implement [LocalBusiness schema](https://schema.org/Attorney) (Attorney type) to establish your firm's identity and location for Google's local knowledge graph. This schema supports both organic rankings and your [Google Business Profile](/blog/law-firm-google-business-profile/) signals when data is consistent. Critical fields: name, address (matching your GBP exactly), phone, URL, opening hours, and geo coordinates.
+Your homepage should implement [LocalBusiness schema](https://schema.org/Attorney) (Attorney type) to establish your firm's identity and location for Google's local knowledge graph. This schema supports both organic rankings and your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) signals when data is consistent. Critical fields: name, address (matching your GBP exactly), phone, URL, opening hours, and geo coordinates.
 
 ### FAQPage Schema
 

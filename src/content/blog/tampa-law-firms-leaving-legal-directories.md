@@ -32,7 +32,7 @@ Compare that with investing the same dollars in your own website's SEO. A well-e
 
 ## The Local Pack Shift
 
-The Google Local Pack — the three business listings that appear above organic results for local attorney searches — has gained significant prominence. Local pack rankings are driven by your [Google Business Profile](/blog/law-firm-google-business-profile/) — a free platform that you own and control, not a paid directory. (Google's own [GBP documentation](https://support.google.com/business/answer/3038177) covers the basics.) A law firm that invests in GBP optimization, systematic review generation, and local SEO signal building can earn top local pack positions that drive consistent, owned traffic without recurring directory fees.
+The Google Local Pack — the three business listings that appear above organic results for local attorney searches — has gained significant prominence. Local pack rankings are driven by your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) — a free platform that you own and control, not a paid directory. (Google's own [GBP documentation](https://support.google.com/business/answer/3038177) covers the basics.) A law firm that invests in GBP optimization, systematic review generation, and local SEO signal building can earn top local pack positions that drive consistent, owned traffic without recurring directory fees.
 
 ## A Practical Transition Framework
 

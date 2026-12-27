@@ -26,9 +26,9 @@ Research consistently shows that the Local Pack captures a disproportionate shar
 
 ## What Top-Ranked Tampa Firms Have in Common
 
-**Review velocity, not just review count.** Firms at the top don't always have the most total reviews — they have the most recent reviews. A firm with 200 reviews and none in the last 90 days will often rank below a firm with 60 reviews and 15 in the last 30 days. Review generation has to be systematic and ongoing. Full framework: [Google Business Profile guide](/blog/law-firm-google-business-profile/).
+**Review velocity, not just review count.** Firms at the top don't always have the most total reviews — they have the most recent reviews. A firm with 200 reviews and none in the last 90 days will often rank below a firm with 60 reviews and 15 in the last 30 days. Review generation has to be systematic and ongoing. Full framework: [Google Business Profile guide](/blog/google-business-profile-law-firm-optimization/).
 
-**Complete, active [Google Business Profiles](/blog/law-firm-google-business-profile/).** Full business description with primary keywords and Tampa geographic references, specific practice area categories, all services listed, photos updated within 90 days, and [Google Posts](https://support.google.com/business/answer/3038177) published weekly.
+**Complete, active [Google Business Profiles](/blog/google-business-profile-law-firm-optimization/).** Full business description with primary keywords and Tampa geographic references, specific practice area categories, all services listed, photos updated within 90 days, and [Google Posts](https://support.google.com/business/answer/3038177) published weekly.
 
 **Citation consistency across directories.** NAP must be letter-perfect across [Avvo](https://www.avvo.com), [Martindale](https://www.martindale.com), [Justia](https://www.justia.com), Yelp, Apple Maps, and the full directory landscape. Full framework: [local SEO guide](/blog/local-seo-law-firms/).
 
@@ -60,7 +60,7 @@ Both systems — local SEO and reviews — work together. [The Playbook Bundle g
 
 - [Local SEO for Law Firms: How to Own 'Attorney Near Me' Searches in Your City](/blog/local-seo-law-firms/)
 - [Tampa Law Firm Marketing in 2026: The Local Competitive Landscape and How to Win It](/blog/tampa-law-firm-marketing-landscape/)
-- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/law-firm-google-business-profile/)
+- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/google-business-profile-law-firm-optimization/)
 - [Finding a Law Firm Marketing Consultant in Tampa Bay: What to Look For](/blog/law-firm-marketing-consultant-tampa-bay/)
 
 ## Frequently Asked Questions

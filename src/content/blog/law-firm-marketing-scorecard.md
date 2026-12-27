@@ -75,7 +75,7 @@ Don't try to track everything at once. Start with CPRC and lead-to-retention con
 
 **Next step:** Once you have baseline numbers, set targets. For example: "Increase lead-to-retention conversion from 18% to 25% in 90 days." Then test one change — like answering calls within 30 seconds. Measure the impact.
 
-If you're overwhelmed, start with a [30-minute marketing audit](/blog/30-minute-marketing-audit/). It'll surface the biggest gaps in your current approach without requiring a consultant or a massive data project.
+If you're overwhelmed, start with a [30-minute marketing audit](/blog/30-minute-marketing-audit-agency-dashboard/). It'll surface the biggest gaps in your current approach without requiring a consultant or a massive data project.
 
 ## The Bottom Line
 

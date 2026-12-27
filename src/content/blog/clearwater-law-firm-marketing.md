@@ -18,7 +18,7 @@ For law firms serving Clearwater and North Pinellas, this creates a real opportu
 
 ## The Clearwater Search Landscape
 
-Clearwater legal searches follow the same patterns as other Florida markets but at lower competition levels. For most Clearwater attorney keyword clusters, the local pack is occupied by 1–2 well-optimized profiles and 1–2 moderately optimized profiles — a much lower bar than Tampa equivalents. A firm with a fully optimized [Google Business Profile](/blog/law-firm-google-business-profile/), consistent local citations, and 30+ recent reviews can realistically hold a top-3 local pack position for most Clearwater attorney searches with 3–6 months of systematic effort.
+Clearwater legal searches follow the same patterns as other Florida markets but at lower competition levels. For most Clearwater attorney keyword clusters, the local pack is occupied by 1–2 well-optimized profiles and 1–2 moderately optimized profiles — a much lower bar than Tampa equivalents. A firm with a fully optimized [Google Business Profile](/blog/google-business-profile-law-firm-optimization/), consistent local citations, and 30+ recent reviews can realistically hold a top-3 local pack position for most Clearwater attorney searches with 3–6 months of systematic effort.
 
 This is not theoretical. I've worked with 8–12 attorney practices in the Clearwater area over the past three years, and the pattern holds: firms that commit to dedicated local SEO typically see ranking movement within 90 days and market visibility dominance within 6 months. That timeline compresses significantly in Tampa proper, where you're competing against 40+ optimized firm profiles for the same search intent.
 

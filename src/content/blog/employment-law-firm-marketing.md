@@ -25,7 +25,7 @@ The cleanest way to see the split is to compare the buyers.
 - **Employee-side (B2C):** The prospect was just terminated, harassed, denied leave or shorted on pay. They search from a phone, often at night, and call several firms. Speed and empathy decide who gets the case.
 - **Employer-side (B2B):** The prospect is an owner, HR director or in-house counsel. They may be responding to a demand letter or an agency charge, or they may be shopping for a firm to keep on call. Trust and specialization decide who gets the engagement.
 
-Fee models follow the buyer. Employee-side cases are usually contingency, which means your marketing has to screen for case value as well as volume. Employer-side work is usually hourly or flat fee, so each client is worth more and you need far fewer of them. I covered how contingency economics change spend decisions in [contingency fee optimization and marketing strategy](/blog/2026-07-29-contingency-fee-optimization-how-marketing-strategy-changes-/).
+Fee models follow the buyer. Employee-side cases are usually contingency, which means your marketing has to screen for case value as well as volume. Employer-side work is usually hourly or flat fee, so each client is worth more and you need far fewer of them. I covered how contingency economics change spend decisions in [contingency fee optimization and marketing strategy](/blog/contingency-fee-optimization-how-marketing-strategy-changes-/).
 
 ## Employment Law Firm Marketing for Employees (B2C)
 
@@ -44,7 +44,7 @@ A fired employee who leaves a voicemail will call the next firm. [Intake speed](
 Employers rarely search "employment lawyer" until something has gone wrong. The work is to be the firm they already know when it does.
 
 - **Publish for the decision-maker:** Handbook updates, wage and hour audits, leave policy changes and what to do when an agency charge arrives. Write for an HR director, not a judge.
-- **Use LinkedIn on purpose:** It is the place to reach owners and HR leaders by role and company size. Start with [networking and relationship building on LinkedIn](/blog/2026-08-29-linkedin-networking-for-business-development-turning-connect/) before spending on ads.
+- **Use LinkedIn on purpose:** It is the place to reach owners and HR leaders by role and company size. Start with [networking and relationship building on LinkedIn](/blog/linkedin-networking-for-business-development-turning-connect/) before spending on ads.
 - **Work the referral channel:** Accountants, PEOs, insurance brokers and business lawyers see problems first. A [referral partner visibility strategy](/blog/law-firm-referral-partner-seo-visibility/) keeps you findable when they send someone your way.
 - **Offer a low-friction first step:** A short compliance review or a seminar for a trade association gives a cautious buyer a way to meet you.
 

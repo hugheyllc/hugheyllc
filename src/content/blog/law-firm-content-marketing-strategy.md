@@ -73,7 +73,7 @@ If you'd like a second opinion from an [independent law firm marketing consultan
 
 ### Related Reading
 
-- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/predictive-analytics-law-firm-growth/)
+- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/law-firm-video-marketing/)
 - [What to Ask Before Hiring a Law Firm Marketing Company (15 Questions That Reveal Everything)](/blog/what-to-ask-law-firm-marketing-company/)
 - [Clearwater Law Firm Marketing: How to Rank and Convert in North Pinellas County](/blog/clearwater-law-firm-marketing/)
 - [Content Marketing for Law Firms: What Actually Drives Retained Clients](/blog/content-marketing-for-law-firms/)

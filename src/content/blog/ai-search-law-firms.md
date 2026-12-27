@@ -32,7 +32,7 @@ The same factors that constitute strong [E-E-A-T](/blog/eeat-law-firm-seo/) for 
 
 **Comprehensive, well-structured answers.** AI systems extract answers from web content. Pages that answer questions completely and clearly — with logical structure, specific details, no fluff — are more likely to be the source of an AI-synthesized answer.
 
-**Consistent local signals.** For "attorney near me" queries, AI search systems still heavily weight local signals — your [Google Business Profile](/blog/law-firm-google-business-profile/), local citations, and geographic content signals carry into AI-assisted local results.
+**Consistent local signals.** For "attorney near me" queries, AI search systems still heavily weight local signals — your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/), local citations, and geographic content signals carry into AI-assisted local results.
 
 ## Schema Markup as an AI Visibility Signal
 
@@ -90,7 +90,7 @@ For law firms, **local search remains the most defensible advantage** in the AI 
 
 Google's AI Overviews and local pack results still operate somewhat separately. When someone searches "personal injury attorney near me" or "DUI lawyer in Tampa," the local pack (map results) and Google Business Profile are still the dominant features. AI Overviews have less influence on these highly localized, transactional queries.
 
-This means if you've optimized your [Google Business Profile](/blog/law-firm-google-business-profile/) — accurate hours, practice areas clearly listed, consistent service area, regular posts, high review velocity — you're still capturing the highest-intent traffic. AI hasn't displaced this yet.
+This means if you've optimized your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) — accurate hours, practice areas clearly listed, consistent service area, regular posts, high review velocity — you're still capturing the highest-intent traffic. AI hasn't displaced this yet.
 
 But informational queries — the ones that used to bring 30–40% of law firm website traffic — are now more likely to hit AI Overviews instead of organic links. Your DUI attorney in Tampa may still rank #1 for "DUI attorney Tampa" (transactional), but "What happens if I get a DUI in Florida" (informational) now shows an AI Overview first, then links.
 

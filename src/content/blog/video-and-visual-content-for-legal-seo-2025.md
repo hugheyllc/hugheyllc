@@ -14,7 +14,7 @@ image: "/images/blog/video-and-visual-content-for-legal-seo-2025.webp"
 
 User behavior in 2025 has changed how potential clients search, retain information and make decisions. Long text-based blogs are still important, but they are no longer enough to win visibility in competitive legal markets. Search engines now prioritize pages that engage users with video, visuals and interactive experiences.
 
-For further insights on 2025 legal marketing trends, see our piece on [video content for law firms](/blog/video-content-for-law-firms/).
+For further insights on 2025 legal marketing trends, see our piece on [video content for law firms](/blog/law-firm-video-marketing/).
 
 ## Why Visual Content Matters for Legal Seo in 2025
 
@@ -32,7 +32,7 @@ Potential clients want quick answers. Visual content helps communicate complex t
 
 Short, polished videos covering processes, common questions, case results and practice focus.
 
-Suggested reading: [Video Marketing for Law Firms](/blog/predictive-analytics-law-firm-growth/)
+Suggested reading: [Video Marketing for Law Firms](/blog/law-firm-video-marketing/)
 
 - **Visual Infographics**
 
@@ -124,7 +124,7 @@ If you'd like a second opinion from an [independent law firm marketing consultan
 
 - [From SEO to AEO: Structuring Your Site So AI and Humans Choose Your Firm](/blog/from-seo-to-aeo-structuring-your-site-so-ai-and-humans-choose-your-firm-2/)
 - [How to Build a Law Firm Website That Ranks on Google AND Converts Visitors Into Clients](/blog/law-firm-website-seo-and-conversion/)
-- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/predictive-analytics-law-firm-growth/)
+- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/law-firm-video-marketing/)
 - [The Small-Firm Playbook for Google’s AI Overviews (AEO) in 2025](/blog/small-firm-aeo-playbook/)
 
 ## Frequently Asked Questions

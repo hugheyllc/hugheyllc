@@ -38,7 +38,7 @@ Unlike Google Ads where visibility stops when spending stops, organic SEO builds
 
 - **Practice area page for each injury type** — car accidents, motorcycle accidents, slip and fall, trucking accidents, wrongful death — each targeting its specific transactional keyword cluster
 
-- **Local SEO and Google Local Pack** — full optimization framework: [Local SEO for Law Firms](/blog/local-seo-law-firms/) and [Google Business Profile Guide](/blog/law-firm-google-business-profile/)
+- **Local SEO and Google Local Pack** — full optimization framework: [Local SEO for Law Firms](/blog/local-seo-law-firms/) and [Google Business Profile Guide](/blog/google-business-profile-law-firm-optimization/)
 
 - **Informational content targeting post-accident research** — "what to do after a car accident in Tampa," "Florida no-fault insurance explained." Pair this with a clear [content marketing strategy](/blog/content-marketing-for-law-firms/) for the intent-mapping process.
 

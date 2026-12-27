@@ -79,11 +79,11 @@ If your firm serves multiple counties — say, Hillsborough, Pinellas, and Pasco
 
 **Local landing pages** built around specific practice area and geography combinations (e.g., "personal injury attorney in Largo, FL") give Google the relevance signals it needs to surface your firm for searches in those specific areas. Done well, they also give prospective clients a page that speaks directly to them instead of a generic pitch about your whole firm.
 
-This is particularly relevant for personal injury practices, where the geographic targeting needs to be surgical. [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases/) covers the channel mix specific to that practice area, but local landing pages are a core component regardless of how you're driving traffic.
+This is particularly relevant for personal injury practices, where the geographic targeting needs to be surgical. [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-tampa-bay/) covers the channel mix specific to that practice area, but local landing pages are a core component regardless of how you're driving traffic.
 
 ## Don't Overlook Directory Listings Entirely
 
-Legal directories like FindLaw and Martindale still serve a citation function even if their direct referral value has changed. The debate about whether they're worth the money is legitimate — [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-and-martindale-are-directory-listings-still-worth-it/) gets into the economics. But from a pure citation perspective, a properly claimed and consistent listing on a high-authority domain still reinforces your GBP prominence signals. Don't pay premium prices for them based on referral traffic alone. Do make sure your NAP data is accurate on every major platform.
+Legal directories like FindLaw and Martindale still serve a citation function even if their direct referral value has changed. The debate about whether they're worth the money is legitimate — [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-martindale-directory-listings/) gets into the economics. But from a pure citation perspective, a properly claimed and consistent listing on a high-authority domain still reinforces your GBP prominence signals. Don't pay premium prices for them based on referral traffic alone. Do make sure your NAP data is accurate on every major platform.
 
 ## Local SEO for Law Firms Is a System, Not a Campaign
 
@@ -93,4 +93,4 @@ None of it is complicated. Most of it is just maintenance and consistency — wh
 
 If you're ready to stop guessing why competitors are outranking you and start building the infrastructure that wins your county, [reach out through the contact page](/contact/). We work with law firms across the Tampa Bay area and Florida on exactly this kind of work — no retainer bloat, no agency hand-holding theater, just the mechanics that actually move rankings.
 
-*Related: [The SEO Audit Every Florida Law Firm Needs (But Rarely Gets)](/blog/law-firm-seo-audit-florida/) | [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases/)*
+*Related: [The SEO Audit Every Florida Law Firm Needs (But Rarely Gets)](/blog/law-firm-seo-audit-florida/) | [Personal Injury Marketing in Tampa Bay: What Actually Drives Cases](/blog/personal-injury-marketing-tampa-bay/)*

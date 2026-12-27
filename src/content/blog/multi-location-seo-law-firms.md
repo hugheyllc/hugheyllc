@@ -62,7 +62,7 @@ The structural work matters more than most firms realize. [Technical SEO wins ev
 
 Specifically:
 
-**Schema markup.** Each location page should have LocalBusiness schema (specifically LegalService schema) that includes the unique address, phone number, geographic coordinates, and hours for that office. This is not something most firms have implemented correctly. [Schema Markup for Law Firms](/blog/law-firm-schema-markup-implementation/) breaks down exactly how to do this without getting it wrong.
+**Schema markup.** Each location page should have LocalBusiness schema (specifically LegalService schema) that includes the unique address, phone number, geographic coordinates, and hours for that office. This is not something most firms have implemented correctly. [Schema Markup for Law Firms](/blog/law-firm-schema-markup/) breaks down exactly how to do this without getting it wrong.
 
 **Internal linking.** Location pages should link to relevant practice area pages and vice versa. If someone lands on your Tampa office page looking for estate planning, they should find a clear path to your estate planning content. If someone lands on your estate planning page, location-specific links should help them find the relevant office.
 
@@ -90,7 +90,7 @@ A link from the Tampa Bay Business Journal helps your Tampa presence. It does al
 
 Tracking local rankings across five or more markets is not a one-dashboard job. You need rank tracking set up per city, GBP performance monitored per listing, and conversion data broken down by location so you know which offices are actually generating leads from organic search and which ones have ranking problems.
 
-If your analytics are still showing you aggregate website traffic without location-level attribution, you're managing blind. [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/) covers the setup that actually tells you what's working where.
+If your analytics are still showing you aggregate website traffic without location-level attribution, you're managing blind. [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/) covers the setup that actually tells you what's working where.
 
 ## The Bottom Line
 
@@ -98,4 +98,4 @@ If your analytics are still showing you aggregate website traffic without locati
 
 If you're managing a multi-office firm and want an honest assessment of where your local search presence is broken, [reach out](/contact/). We work with law firm networks on exactly this kind of structured local SEO—no generic audits, no cookie-cutter recommendations.
 
-*Related: [Schema Markup for Law Firms: The Unsexy Tactic That Actually Moves the Needle](/blog/law-firm-schema-markup-implementation/) | [Reputation Management for Law Firms: Review Sites That Actually Matter](/blog/law-firm-review-management/)*
+*Related: [Schema Markup for Law Firms: The Unsexy Tactic That Actually Moves the Needle](/blog/law-firm-schema-markup/) | [Reputation Management for Law Firms: Review Sites That Actually Matter](/blog/law-firm-review-management/)*

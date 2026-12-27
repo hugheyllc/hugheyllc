@@ -30,7 +30,7 @@ Use three filters when choosing a topic:
 - **A deadline or trigger.** New legislation, a filing window, a renewal cycle or a regulatory change gives people a reason to attend now.
 - **A natural next step.** If the session raises a question only an individual consultation can answer, the webinar has done its job.
 
-For consumer practices, the audience is usually the person facing the problem. For business practices, the stronger audience is often a referral source: accountants, HR consultants, insurance brokers and wealth advisors who serve the same clients. A session built for them, with a clear explanation of when to refer, can produce more matters than one aimed at the public. The [strategic partnerships](/blog/2026-07-23-strategic-partnerships-with-accountants-financial-advisors-a/) approach covers how those relationships work.
+For consumer practices, the audience is usually the person facing the problem. For business practices, the stronger audience is often a referral source: accountants, HR consultants, insurance brokers and wealth advisors who serve the same clients. A session built for them, with a clear explanation of when to refer, can produce more matters than one aimed at the public. The [strategic partnerships](/blog/strategic-partnerships-with-accountants-financial-advisors-a/) approach covers how those relationships work.
 
 ## How Do You Promote a Law Firm Webinar?
 
