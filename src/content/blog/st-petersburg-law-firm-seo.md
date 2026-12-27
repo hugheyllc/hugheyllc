@@ -24,7 +24,7 @@ Law firms serving the St. Petersburg and Pinellas County market face a distinct 
 
 ## The GBP Optimization Priority for St. Pete Firms
 
-The local pack for many St. Pete attorney searches is dominated by firms with GBP scores that are frankly mediocre — because the competition hasn't invested in this either. Specific GBP actions for the St. Pete market: set the most specific practice area category available, add St. Petersburg, Clearwater, Largo, Pinellas Park, and relevant Pinellas County cities as service areas, publish Google Posts twice weekly, seed your Q&A section with questions specific to St. Pete geography, and generate reviews consistently — a firm with 30 recent reviews will consistently outrank a firm with 200 older ones. Full GBP optimization framework: [Google Business Profile guide for law firms](/blog/law-firm-google-business-profile/).
+The local pack for many St. Pete attorney searches is dominated by firms with GBP scores that are frankly mediocre — because the competition hasn't invested in this either. Specific GBP actions for the St. Pete market: set the most specific practice area category available, add St. Petersburg, Clearwater, Largo, Pinellas Park, and relevant Pinellas County cities as service areas, publish Google Posts twice weekly, seed your Q&A section with questions specific to St. Pete geography, and generate reviews consistently — a firm with 30 recent reviews will consistently outrank a firm with 200 older ones. Full GBP optimization framework: [Google Business Profile guide for law firms](/blog/google-business-profile-law-firm-optimization/).
 
 ## Citation Building for the Pinellas Market
 

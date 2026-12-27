@@ -53,13 +53,13 @@ First, your opening line is everything. LinkedIn truncates posts, and your first
 
 Second, white space is your friend. Dense paragraphs are a visual stop sign on mobile, which is where most LinkedIn browsing happens. Short paragraphs, occasional line breaks, and a clear structure make your content feel readable before someone has even started reading it.
 
-I touched on some of these execution principles in my piece on [thought leadership on LinkedIn for legal professionals](/blog/legal-thought-leadership-on-linkedin/), and those fundamentals apply directly here — the attorneys who build real audiences tend to be disciplined about both what they say and how it looks on screen.
+I touched on some of these execution principles in my piece on [thought leadership on LinkedIn for legal professionals](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), and those fundamentals apply directly here — the attorneys who build real audiences tend to be disciplined about both what they say and how it looks on screen.
 
 ## What Peers Engage With vs. What Clients Engage With
 
 Here's a distinction that most attorneys gloss over, and it costs them strategic clarity: content that gets engagement from peers and content that converts potential clients are not the same thing, and shouldn't be.
 
-Peer engagement — comments, shares, and direct messages from other attorneys — is valuable for a specific set of reasons. It builds referral relationships. It establishes your reputation within your professional community. It opens doors to speaking opportunities, co-authorship, and collaborative relationships. As I explored in [building a referral network through strategic partnerships](/blog/strategic-partnerships-with-accountants-financial-advisors/), the attorneys who receive the most peer referrals are almost always the ones who've made themselves visible and credible within their networks long before any specific referral opportunity arises. LinkedIn is one of the most efficient ways to do that at scale.
+Peer engagement — comments, shares, and direct messages from other attorneys — is valuable for a specific set of reasons. It builds referral relationships. It establishes your reputation within your professional community. It opens doors to speaking opportunities, co-authorship, and collaborative relationships. As I explored in [building a referral network through strategic partnerships](/blog/strategic-partnerships-with-accountants-financial-advisors-a/), the attorneys who receive the most peer referrals are almost always the ones who've made themselves visible and credible within their networks long before any specific referral opportunity arises. LinkedIn is one of the most efficient ways to do that at scale.
 
 Client-facing content, by contrast, needs to answer different questions — "Can I trust this attorney?" and "Do they understand my problem?" That content tends to be more explanatory, more reassuring in tone, and more explicit about outcomes.
 

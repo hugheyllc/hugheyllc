@@ -38,7 +38,7 @@ Start with a short list rather than a long one. Most firms get better returns fr
 
 ### Match the group to who sends work
 
-Referral sources differ by practice area. An estate planning firm benefits from the real property and elder law sections. A personal injury firm often gets more from a trial lawyers association than from the general county bar. Reviewing [which professionals send each practice area the most consistent leads](/blog/2026-07-26-industry-specific-referral-sources-who-sends-your-practice-a/) helps decide where to spend limited hours.
+Referral sources differ by practice area. An estate planning firm benefits from the real property and elder law sections. A personal injury firm often gets more from a trial lawyers association than from the general county bar. Reviewing [which professionals send each practice area the most consistent leads](/blog/industry-specific-referral-sources-who-sends-your-practice-a/) helps decide where to spend limited hours.
 
 ### Choose one adjacent committee
 
@@ -56,7 +56,7 @@ The meeting is the start. Most of the return comes from what happens in the 30 d
 2. **Move to a one-on-one.** A coffee or lunch with a lawyer in a complementary practice is where referral relationships actually form.
 3. **Refer first when it is appropriate.** Lawyers tend to send work to colleagues they have sent work to, so a genuine, unforced referral often starts the exchange.
 4. **Keep contact light and regular.** A quarterly check-in or a useful article beats a sales pitch.
-5. **Connect online.** A [LinkedIn connection strategy](/blog/2026-08-29-linkedin-networking-for-business-development-turning-connect/) keeps the relationship visible between meetings.
+5. **Connect online.** A [LinkedIn connection strategy](/blog/linkedin-networking-for-business-development-turning-connect/) keeps the relationship visible between meetings.
 
 Your online presence also matters here. A lawyer who is considering a referral will often look up the recipient first, which makes [attorney bio pages that convert](/blog/attorney-bio-pages-that-convert/) and a site that supports referral partners part of the networking program. Hughey LLC sees firms lose referrals simply because the referred lawyer's website did not make the practice focus clear.
 

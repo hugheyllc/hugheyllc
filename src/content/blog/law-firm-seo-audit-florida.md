@@ -42,7 +42,7 @@ A real content audit examines:
 - **Thin content** — A 200-word practice area page with one stock photo is not going to rank in a competitive Florida market. It's also not going to convert if somehow it does.
 - **Geographic targeting** — Florida is a large, multi-market state. A Miami firm and a Tampa firm have fundamentally different competitive landscapes. Generic Florida-wide targeting is often the wrong strategy.
 
-If you want a deeper look at what actually drives conversions in a competitive Florida practice area, the post on [personal injury marketing in Tampa Bay](/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases/) covers the specific dynamics worth understanding.
+If you want a deeper look at what actually drives conversions in a competitive Florida practice area, the post on [personal injury marketing in Tampa Bay](/blog/personal-injury-marketing-tampa-bay/) covers the specific dynamics worth understanding.
 
 ### 3. Local SEO and Google Business Profile
 
@@ -53,7 +53,7 @@ A proper local audit covers:
 - **Google Business Profile completeness and accuracy** — Categories, service areas, hours, photos, Q&A. These details affect local pack rankings directly.
 - **Review velocity and response patterns** — It's not just the number of reviews. Recency matters. A firm with 200 reviews and nothing posted in 18 months looks stagnant.
 - **Citation consistency** — Your NAP (Name, Address, Phone) data needs to be consistent across all directories. Inconsistencies confuse Google and dilute local authority.
-- **Directory presence and quality** — This is also a good time to evaluate whether paid directory listings are worth the cost. [FindLaw and Martindale still get the question](/blog/findlaw-and-martindale-are-directory-listings-still-worth-it/) — the answer depends on your market and practice area, not a blanket yes or no.
+- **Directory presence and quality** — This is also a good time to evaluate whether paid directory listings are worth the cost. [FindLaw and Martindale still get the question](/blog/findlaw-martindale-directory-listings/) — the answer depends on your market and practice area, not a blanket yes or no.
 
 ### 4. Backlink Profile and Authority
 
@@ -72,11 +72,11 @@ After looking at a lot of law firm websites, certain patterns show up repeatedly
 
 **Targeting the entire state instead of their actual market.** Florida is not one market. Competing for statewide terms when your firm serves Hillsborough and Pinellas counties is a budget drain with minimal return.
 
-**Letting agencies report on activity instead of outcomes.** Rankings and impressions are inputs. Calls, form fills, and retained clients are outputs. If your monthly report doesn't connect the two, you can't evaluate performance — which is likely by design. The post on [why law firms fire their marketing agency](/blog/why-law-firms-fire-their-marketing-agency/) gets into this dynamic in detail.
+**Letting agencies report on activity instead of outcomes.** Rankings and impressions are inputs. Calls, form fills, and retained clients are outputs. If your monthly report doesn't connect the two, you can't evaluate performance — which is likely by design. The post on [why law firms fire their marketing agency](/blog/why-law-firms-fire-marketing-agency/) gets into this dynamic in detail.
 
-**Trusting vendor audits as objective assessments.** An agency that sells you an audit and then sells you the fix has a conflict of interest. That's not an audit — it's a proposal with extra steps. If you want an independent read on what to expect from a vendor relationship, the [10 questions to ask before hiring a law firm marketing agency](/blog/10-questions-to-ask-before-hiring-a-law-firm-marketing-agency/) is a useful starting point.
+**Trusting vendor audits as objective assessments.** An agency that sells you an audit and then sells you the fix has a conflict of interest. That's not an audit — it's a proposal with extra steps. If you want an independent read on what to expect from a vendor relationship, the [10 questions to ask before hiring a law firm marketing agency](/blog/what-to-ask-law-firm-marketing-company/) is a useful starting point.
 
-**Not tracking cost per retained client.** SEO spend without a clear view of what a retained client actually costs you is an open checkbook. [Clio's annual Legal Trends Report](https://www.clio.com/resources/legal-trends/) documents how few law firms track meaningful marketing ROI—making it easy for vendors to obscure underperformance. Before you evaluate whether your SEO is working, you need to know what "working" means in dollars. [Calculating your true cost per retained client](/blog/how-to-calculate-your-true-cost-per-retained-client/) gives you the framework to do that.
+**Not tracking cost per retained client.** SEO spend without a clear view of what a retained client actually costs you is an open checkbook. [Clio's annual Legal Trends Report](https://www.clio.com/resources/legal-trends/) documents how few law firms track meaningful marketing ROI—making it easy for vendors to obscure underperformance. Before you evaluate whether your SEO is working, you need to know what "working" means in dollars. [Calculating your true cost per retained client](/blog/cost-per-retained-client-law-firm/) gives you the framework to do that.
 
 ## How Do You Know If Your SEO Is Actually Working?
 
@@ -84,7 +84,7 @@ The short answer: track the right metrics and require attribution clarity from w
 
 Rankings are a leading indicator, not a result. Traffic is an intermediate metric. **Phone calls and contact form submissions from organic search that convert to retained clients** — that's the metric that matters. Your CRM and intake process need to be tight enough to capture source data accurately, or none of the upstream metrics are actionable.
 
-If you're working with a large vendor and feeling like you're not getting a straight answer, it's worth understanding the structural differences between agencies and independent consultants — [this breakdown of agency vs. consultant dynamics](/blog/agency-vs-consultant-what-every-firm-principal-should-know/) is direct about the tradeoffs.
+If you're working with a large vendor and feeling like you're not getting a straight answer, it's worth understanding the structural differences between agencies and independent consultants — [this breakdown of agency vs. consultant dynamics](/blog/agency-vs-consultant-law-firm-marketing/) is direct about the tradeoffs.
 
 ## What to Do Next
 
@@ -92,4 +92,4 @@ If you've never had an independent **SEO audit for your Florida law firm** — o
 
 I work with law firms in Tampa Bay and across Florida on exactly this: independent audits, honest assessments, and marketing strategy that connects to cases rather than vanity metrics. If you want to find out what's actually going on with your SEO before committing more budget, [reach out here](/contact/).
 
-*Related: [Why Law Firms Fire Their Marketing Agency (And What to Do Instead)](/blog/why-law-firms-fire-their-marketing-agency/) | [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/)*
+*Related: [Why Law Firms Fire Their Marketing Agency (And What to Do Instead)](/blog/why-law-firms-fire-marketing-agency/) | [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/)*

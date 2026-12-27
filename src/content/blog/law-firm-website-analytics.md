@@ -85,7 +85,7 @@ If you'd like a second opinion from an [independent law firm marketing consultan
 
 - [Why Your Law Firm's Website Is Losing Clients Before They Even Call](/blog/law-firm-website-losing-clients/)
 - [How to Build a Law Firm Website That Ranks on Google AND Converts Visitors Into Clients](/blog/law-firm-website-seo-and-conversion/)
-- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/predictive-analytics-law-firm-growth/)
+- [The Future of Law Firm Video Marketing: Compliance Meets Conversion](/blog/law-firm-video-marketing/)
 - [Call Tracking, CRM &amp; Web Analytics: How to Connect the Dots for Your Firm’s Intake](/blog/call-tracking-crm-web-analytics-how-to-connect-the-dots-for-your-firms-intake/)
 
 ## Frequently Asked Questions

@@ -29,7 +29,7 @@ Useful questions this data can answer:
 - How long does a matter take from open to first payment, by source?
 - Which matter types consume the most attorney hours relative to what is collected?
 
-These are the inputs behind [client lifetime value](/blog/2026-07-10-how-to-calculate-client-lifetime-value/) and [cost per retained client](/blog/cost-per-retained-client-law-firm/). Without billing data, both calculations stay estimates.
+These are the inputs behind [client lifetime value](/blog/how-to-calculate-client-lifetime-value-law-firms/) and [cost per retained client](/blog/cost-per-retained-client-law-firm/). Without billing data, both calculations stay estimates.
 
 ## How Do Clio Manage, MyCase and PracticePanther Handle Marketing Reporting?
 

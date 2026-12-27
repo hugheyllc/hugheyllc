@@ -31,7 +31,7 @@ Choose the most specific primary category available. "Personal injury attorney" 
 
 Your business name should match your actual firm name exactly. Adding keywords to your business name violates Google's guidelines and risks suspension. Your firm name is your firm name—nothing more.
 
-Make sure your NAP (name, address, phone number) is consistent across your website, GBP, and every other directory where your firm appears. Inconsistencies confuse Google and erode trust signals. If you're running a [broader local SEO strategy](https://hugheyllc.com/local-seo-for-law-firms/), NAP consistency is non-negotiable.
+Make sure your NAP (name, address, phone number) is consistent across your website, GBP, and every other directory where your firm appears. Inconsistencies confuse Google and erode trust signals. If you're running a [broader local SEO strategy](/blog/local-seo-law-firms/), NAP consistency is non-negotiable.
 
 ## Profile Completeness as a Ranking Signal
 
@@ -61,7 +61,7 @@ GBP posts are a free content channel that most law firms completely ignore. That
 
 Post weekly updates about your practice areas, legal topics relevant to your community, firm news, or case results (where appropriate and ethically permitted). Posts appear directly on your profile and can influence which queries your profile surfaces for.
 
-Each post can include a call-to-action button—"Learn more," "Call now," or a link to a relevant page on your site. This creates a direct pathway from search to your website. If you're producing [content for your law firm's blog](https://hugheyllc.com/law-firm-blogging-strategy/), repurpose key points as GBP posts to extend their reach.
+Each post can include a call-to-action button—"Learn more," "Call now," or a link to a relevant page on your site. This creates a direct pathway from search to your website. If you're producing [content for your law firm's blog](/blog/law-firm-content-marketing-strategy/), repurpose key points as GBP posts to extend their reach.
 
 Posts expire after six months, but their SEO value is highest in the first seven days. Consistency is the key. A firm that posts weekly builds a profile that Google views as active and authoritative.
 
@@ -77,7 +77,7 @@ Enable messaging if your firm can respond promptly. Google tracks response times
 
 GBP Insights provides data on how people find your listing, what actions they take, and which queries trigger your profile. Review this data monthly.
 
-Pay attention to which search queries are driving views. If you're showing up for irrelevant terms, your categories or description may need adjustment. If you're not showing up for core practice areas, that's a signal to strengthen those signals in your profile, your [website's on-page SEO](https://hugheyllc.com/law-firm-seo-guide/), and your broader citation strategy.
+Pay attention to which search queries are driving views. If you're showing up for irrelevant terms, your categories or description may need adjustment. If you're not showing up for core practice areas, that's a signal to strengthen those signals in your profile, your [website's on-page SEO](/services/always-publishing-always-ranking/), and your broader citation strategy.
 
 Track phone calls, direction requests, and website clicks as leading indicators. These are the actions that precede client intake, and they give you a clearer picture of GBP's contribution to your pipeline than rankings alone.
 

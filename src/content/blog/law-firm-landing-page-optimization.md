@@ -34,7 +34,7 @@ A high-converting landing page has one primary CTA visible without scrolling. Fo
 
 Legal is a high-stakes, high-trust purchase. Prospective clients need reassurance before they'll pick up the phone. The most effective social proof elements for law firm landing pages, in order of impact:
 
-- Star rating + number of reviews with a direct link to your [Google Business Profile](/blog/law-firm-google-business-profile/)
+- Star rating + number of reviews with a direct link to your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/)
 - 2–3 specific client testimonials (not generic praise — specific outcomes: "They recovered $180,000 for my case after another firm said I had no claim")
 - Bar association memberships and relevant certifications
 - Press mentions or case results (where ethics rules permit)

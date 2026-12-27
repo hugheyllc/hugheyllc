@@ -57,7 +57,7 @@ You cannot optimize what you cannot measure. And most law firm PPC accounts are 
 
 Common problems include counting form submissions that go to spam, tracking phone calls that never connected, or attributing conversions to the wrong campaigns because view-through attribution is misconfigured. If your Google Ads dashboard shows a healthy cost per conversion but your intake team isn't seeing a corresponding volume of qualified leads, your tracking is lying to you.
 
-Proper conversion tracking for legal paid search should capture phone calls by source, form submissions with quality indicators, and ideally connect back to your CRM so you know which clicks actually became signed clients. [Setting up advanced conversion tracking](/blog/advanced-conversion-tracking-law-firms/) is more involved than dropping a tag on a thank-you page — but without it, you're flying blind.
+Proper conversion tracking for legal paid search should capture phone calls by source, form submissions with quality indicators, and ideally connect back to your CRM so you know which clicks actually became signed clients. [Setting up advanced conversion tracking](/blog/law-firm-marketing-roi-tracking/) is more involved than dropping a tag on a thank-you page — but without it, you're flying blind.
 
 ## Mistake #6: Letting Google's Recommendations Run the Account
 

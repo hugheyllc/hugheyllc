@@ -43,7 +43,7 @@ The [cost per retained client framework](/blog/cost-per-retained-client-law-firm
 
 **Hyperlocal content.** Create pages and blog posts that target specific cities and communities within Pinellas. "Estate planning attorney Dunedin" has virtually no competition. "Family law lawyer Largo" is wide open. These searches have lower volume individually, but collectively they represent significant opportunity — and they convert at higher rates because the searcher sees geographic relevance.
 
-**Google Business Profile optimization.** Your GBP is the single most important asset for local visibility in Pinellas County. That means the right categories, complete services, regular posts, and photos. Most firms set it up once and forget it. The firms that maintain it consistently outperform in map pack results. I've written a complete guide to [law firm Google Business Profile optimization](/blog/law-firm-google-business-profile/).
+**Google Business Profile optimization.** Your GBP is the single most important asset for local visibility in Pinellas County. That means the right categories, complete services, regular posts, and photos. Most firms set it up once and forget it. The firms that maintain it consistently outperform in map pack results. I've written a complete guide to [law firm Google Business Profile optimization](/blog/google-business-profile-law-firm-optimization/).
 
 **Intake process audit.** This is where the real money is in Pinellas County. I consistently find that firms are losing 30-50% of qualified leads between first contact and consultation. That's not a marketing problem — it's an operations problem that no amount of ad spend will fix. Fixing intake is the highest-ROI move most Pinellas firms can make.
 

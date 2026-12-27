@@ -32,7 +32,7 @@ The above-the-fold section needs to accomplish four things simultaneously:
 
 Immediately below the hero:
 
-- **Google review aggregate** — star rating with review count linking to your [Google Business Profile](/blog/law-firm-google-business-profile/). Third-party validation converts better than self-reported credentials.
+- **Google review aggregate** — star rating with review count linking to your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/). Third-party validation converts better than self-reported credentials.
 
 - **2–3 specific client testimonials** — outcome-specific: "They recovered my full ownership stake in 6 months" beats "great attorneys, highly recommend."
 

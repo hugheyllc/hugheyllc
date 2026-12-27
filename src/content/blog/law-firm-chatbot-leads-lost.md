@@ -68,7 +68,7 @@ Chatbots aren't useless. They can play a productive role in law firm lead flow w
 
 **Use chatbots for triage, not intake.** A bot can ask two or three quick questions — practice area, general situation, whether it's time-sensitive — and then route accordingly. That's a narrow, useful job. It's not a replacement for a conversation.
 
-**Build the escalation path first, then the bot.** Before you worry about chatbot scripts, answer this: when a prospect needs a human, who is available, how fast, and through what channel? If you can't answer that, no chatbot will save you. [Poor conversion tracking makes this invisible](/blog/advanced-conversion-tracking-law-firms/) — most firms have no idea where chatbot conversations drop off because they're not measuring it properly.
+**Build the escalation path first, then the bot.** Before you worry about chatbot scripts, answer this: when a prospect needs a human, who is available, how fast, and through what channel? If you can't answer that, no chatbot will save you. [Poor conversion tracking makes this invisible](/blog/law-firm-marketing-roi-tracking/) — most firms have no idea where chatbot conversations drop off because they're not measuring it properly.
 
 **Set expectations explicitly.** "Our intake team is available Monday–Friday, 8am–6pm. Leave your contact info and we'll call you within 2 hours." That's honest. That converts. Vague promises don't.
 
@@ -92,4 +92,4 @@ Everything else is a expensive way to make your website worse.
 
 If you want a second set of eyes on your chatbot setup — or your full lead conversion stack — [we're straightforward about what we find and what it costs to fix it](/contact/). No vendor relationships. No upsell on software. Just an honest assessment.
 
-*Related: [The Intake Form That's Costing You Clients: Form Abandonment in Legal Services](/blog/law-firm-intake-form-abandonment-rates/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/)*
+*Related: [The Intake Form That's Costing You Clients: Form Abandonment in Legal Services](/blog/law-firm-intake-form-abandonment-rates/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/)*

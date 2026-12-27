@@ -22,7 +22,7 @@ Your competitive set for SEO purposes is not necessarily who you compete with in
 
 Start with a handful of your most important practice area searches — "Tampa personal injury attorney," "divorce lawyer Hillsborough County," whatever fits your practice. Look at page one. Note the domains that appear repeatedly across multiple queries. Those are your SEO competitors.
 
-You'll often find a mix of: individual firm websites, aggregator directories like FindLaw or Avvo, and sometimes law school or bar association pages. For this exercise, focus on the individual firm websites. Directories are a different problem — if you want the full picture on whether those listings are worth your time, [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-and-martindale-are-directory-listings-still-worth-it/) is worth reading separately.
+You'll often find a mix of: individual firm websites, aggregator directories like FindLaw or Avvo, and sometimes law school or bar association pages. For this exercise, focus on the individual firm websites. Directories are a different problem — if you want the full picture on whether those listings are worth your time, [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-martindale-directory-listings/) is worth reading separately.
 
 Once you have three to five competitor domains, you're ready to pull data.
 
@@ -77,7 +77,7 @@ If a competitor consistently outranks you despite thinner content, there are usu
 
 **Google Business Profile**: For local searches, the map pack often appears above organic results. A well-optimized GBP can dominate even when the underlying website is mediocre. If you haven't gone deep on GBP optimization, [Google Business Profile Optimization for Law Firms: Beyond the Basics](/blog/google-business-profile-law-firm-optimization/) is worth your time.
 
-**Technical health**: A faster, cleaner, mobile-optimized site gets the benefit of the doubt from Google. If your site has technical issues — crawl errors, slow load times, or mobile usability problems — competitor keyword research won't save you. Check [Mobile-First Indexing and Law Firm Websites: Is Yours Actually Mobile-Friendly?](/blog/law-firm-mobile-first-indexing-seo/) if you haven't confirmed your site is in good shape.
+**Technical health**: A faster, cleaner, mobile-optimized site gets the benefit of the doubt from Google. If your site has technical issues — crawl errors, slow load times, or mobile usability problems — competitor keyword research won't save you. Check [Mobile-First Indexing and Law Firm Websites: Is Yours Actually Mobile-Friendly?](/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/) if you haven't confirmed your site is in good shape.
 
 ## Step 6: Prioritize What to Build First
 
@@ -93,7 +93,7 @@ If you're tracking this work properly, you'll want a system for measuring whethe
 
 Competitor keyword analysis is not a one-time project. Rankings shift, competitors publish new content, and Google's algorithm updates reshuffle the deck regularly. If a firm that was ranking below you suddenly surges past you, you want to catch it early — not six months later when they've built a lead. Set a reminder to re-run this analysis every quarter. It takes less time once you have a baseline.
 
-If your site has already lost ground and you're trying to understand why, [The SEO Graveyard: Why Law Firm Websites Stop Ranking (And How to Resurrect Them)](/blog/law-firm-seo-ranking-drop-recovery/) covers the most common causes and the recovery path.
+If your site has already lost ground and you're trying to understand why, [The SEO Graveyard: Why Law Firm Websites Stop Ranking (And How to Resurrect Them)](/blog/content-decay-law-firm-seo/) covers the most common causes and the recovery path.
 
 If you'd like help running a **law firm competitor keyword analysis** for your market — pulling the data, identifying the real gaps, and building a content plan that targets them — [get in touch](/contact/). This is a defined process with defined outputs, and it's considerably faster when you're not starting from scratch.
 

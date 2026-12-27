@@ -35,7 +35,7 @@ The foundation of LinkedIn business development is your connection base, and mos
 
 What you actually want is a curated list of ideal referral sources, prospective clients, and influential voices in your target industry. I've found it useful to think in three buckets: (1) people who can send you work directly, (2) people who advise the same clients you want to serve, and (3) thought leaders whose audiences overlap with your target market. When you approach connection-building with this framework, every new connection has a purpose.
 
-As I explored in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors/), some of the most valuable referral relationships attorneys can build are with professionals who serve the same clients from a different angle. LinkedIn is one of the best places to initiate and nurture those cross-disciplinary relationships before you ever pick up the phone.
+As I explored in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors-a/), some of the most valuable referral relationships attorneys can build are with professionals who serve the same clients from a different angle. LinkedIn is one of the best places to initiate and nurture those cross-disciplinary relationships before you ever pick up the phone.
 
 ## Content That Creates Conversations (Not Just Impressions)
 
@@ -43,7 +43,7 @@ Here's the thing about LinkedIn content for attorneys: the goal isn't virality. 
 
 The content that tends to do this best is specific and opinionated. Not "here are some thoughts on the new data privacy regulations," but "here's what this regulation actually means for mid-size software companies and why most of them are underprepared." You're not writing for everyone. You're writing for the general counsel at a Series B SaaS company who's going to read that post and forward it to a colleague.
 
-I've written more extensively about this in [Thought Leadership on LinkedIn for Lawyers](/blog/legal-thought-leadership-on-linkedin/), but the core principle is this: share your actual perspective, not just information. Any lawyer can share a link to a legal update. Only *you* can share your twenty years of hard-won judgment about what it means in practice.
+I've written more extensively about this in [Thought Leadership on LinkedIn for Lawyers](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), but the core principle is this: share your actual perspective, not just information. Any lawyer can share a link to a legal update. Only *you* can share your twenty years of hard-won judgment about what it means in practice.
 
 ## The Follow-Up Framework That Turns Connections Into Conversations
 
@@ -57,7 +57,7 @@ After four to six weeks of genuine engagement, you've earned the right to sugges
 
 LinkedIn doesn't operate in a vacuum. Your most effective business development strategy will connect your LinkedIn activity to your broader referral-building and relationship management efforts. The attorneys who get the most out of LinkedIn aren't treating it as a separate marketing channel — they're using it as the top of a funnel that leads to coffee meetings, speaking engagements, co-authored articles, and formal referral relationships.
 
-This is why I always encourage attorneys to think about their LinkedIn network in the context of a more structured business development approach. As I outlined in [Building an Internal Referral Program for Law Firms](/blog/building-an-internal-referral-program-law-firm/), the discipline of systematically identifying, tracking, and nurturing relationships — whether they originate on LinkedIn or elsewhere — is what separates firms that grow intentionally from firms that grow by accident.
+This is why I always encourage attorneys to think about their LinkedIn network in the context of a more structured business development approach. As I outlined in [Building an Internal Referral Program for Law Firms](/blog/internal-referral-program-law-firm/), the discipline of systematically identifying, tracking, and nurturing relationships — whether they originate on LinkedIn or elsewhere — is what separates firms that grow intentionally from firms that grow by accident.
 
 When a LinkedIn connection becomes a referral source, you need a system for managing that relationship over time. LinkedIn is the starting point. Your CRM, your calendar, and your follow-through habits are what close the loop.
 

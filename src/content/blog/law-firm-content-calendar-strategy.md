@@ -99,7 +99,7 @@ A **law firm content calendar** should have blank space built into it. Some cont
 
 A great content calendar produces nothing if the underlying site has technical problems suppressing your rankings. Before you invest heavily in content production, make sure you're not publishing into a broken environment. [Technical SEO issues that law firms overlook](/blog/technical-seo-law-firms-overlooked/) can quietly undermine months of content work without anyone noticing until traffic drops.
 
-Similarly, if your firm has gone through or is planning a website rebuild, be careful. A redesign that wrecks your URL structure can erase existing content equity overnight—[preserving your rankings during a law firm website redesign](/blog/law-firm-website-redesign-seo-preservation/) requires deliberate planning, not an afterthought.
+Similarly, if your firm has gone through or is planning a website rebuild, be careful. A redesign that wrecks your URL structure can erase existing content equity overnight—[preserving your rankings during a law firm website redesign](/blog/law-firm-website-launch-checklist/) requires deliberate planning, not an afterthought.
 
 ## Measuring Whether the Calendar Is Working
 

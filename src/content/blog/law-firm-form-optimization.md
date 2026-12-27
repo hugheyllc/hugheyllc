@@ -25,7 +25,7 @@ Before you redesign anything, you need to understand where people are dropping o
 Here's what to look for:
 
 - **Field count.** Count every required field. If you're above five for an initial inquiry form, you're over the line.
-- **Mobile rendering.** Pull up your form on a real phone. Does the keyboard obscure fields? Do dropdowns work? Is the submit button visible without scrolling? If you haven't checked recently, do it now. [Mobile-first indexing affects more than just rankings](/blog/law-firm-mobile-first-indexing-seo/) — a form that breaks on mobile is a form that doesn't convert.
+- **Mobile rendering.** Pull up your form on a real phone. Does the keyboard obscure fields? Do dropdowns work? Is the submit button visible without scrolling? If you haven't checked recently, do it now. [Mobile-first indexing affects more than just rankings](/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/) — a form that breaks on mobile is a form that doesn't convert.
 - **Page load speed.** A form on a slow page doesn't get seen. If your contact page takes more than three seconds to load, a meaningful percentage of prospects are already gone.
 - **Placement.** If your contact form only exists on a dedicated Contact page, you're leaving conversions on the table. Forms belong on practice area pages too — close to where the decision happens.
 - **Trust signals.** Is there anything near the form that reduces anxiety? Attorney credentials, a brief privacy note, a simple reassurance about confidentiality? Absence of trust signals is its own kind of friction.

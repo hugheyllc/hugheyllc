@@ -26,7 +26,7 @@ Google's local pack algorithm underwent quiet but significant updates throughout
 
 The most consequential change: Google's emphasis on "engagement recency" signals. A law firm's GBP that hasn't posted in six weeks is functionally invisible compared to one posting weekly, even if the dormant profile has more total reviews. The algorithm now heavily weights recent activity as a proxy for whether a business is actively serving clients.
 
-This doesn't mean you need daily posts—but it does mean you need a system. In accounts I've reviewed, [law firms with optimized Google Business Profiles](/blog/law-firm-google-business-profile/) that maintain weekly posts consistently outrank competitors with better overall review counts but inconsistent engagement patterns.
+This doesn't mean you need daily posts—but it does mean you need a system. In accounts I've reviewed, [law firms with optimized Google Business Profiles](/blog/google-business-profile-law-firm-optimization/) that maintain weekly posts consistently outrank competitors with better overall review counts but inconsistent engagement patterns.
 
 The second shift: Google is parsing review content more aggressively. Reviews that mention specific practice areas, case types, or attorney names carry more weight for relevant searches than generic "great lawyer" testimonials. A family law firm with 30 reviews that mention "divorce," "custody," or "family law" will outperform a firm with 50 generic reviews when someone searches "divorce attorney near me."
 

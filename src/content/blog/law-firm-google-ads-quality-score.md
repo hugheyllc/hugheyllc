@@ -111,7 +111,7 @@ If you'd like a second opinion from an [independent law firm marketing consultan
 ### Related Reading
 
 - [Google Ads for Law Firms: Why Most Campaigns Fail — And What the Winning Ones Do Differently](/blog/google-ads-law-firms/)
-- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/law-firm-google-business-profile/)
+- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/google-business-profile-law-firm-optimization/)
 - [Content Marketing for Law Firms: What Actually Drives Retained Clients](/blog/content-marketing-for-law-firms/)
 - [From PPC to Profit: Mapping Spend to Revenue in Your Law Practice](/blog/from-ppc-to-profit-mapping-spend-to-revenue-in-your-law-practice/)
 

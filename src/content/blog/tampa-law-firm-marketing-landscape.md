@@ -34,7 +34,7 @@ The Tampa Bay metro area — Hillsborough, Pinellas, and Pasco counties combined
 
 **Topical authority.** Most Tampa law firm websites have some content but very few have the kind of comprehensive, well-structured topical authority that Google rewards with broad, sustained rankings.
 
-**Local pack optimization.** The Google Local Pack generates disproportionate click-through for attorney searches. [Google Business Profile optimization](/blog/law-firm-google-business-profile/), consistent citation management ([Google's GBP guidelines](https://support.google.com/business/answer/3038177)), and systematic review generation are underinvested by most Tampa firms relative to their impact.
+**Local pack optimization.** The Google Local Pack generates disproportionate click-through for attorney searches. [Google Business Profile optimization](/blog/google-business-profile-law-firm-optimization/), consistent citation management ([Google's GBP guidelines](https://support.google.com/business/answer/3038177)), and systematic review generation are underinvested by most Tampa firms relative to their impact.
 
 ## The Vendor Landscape in Tampa
 

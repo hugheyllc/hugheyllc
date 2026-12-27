@@ -38,7 +38,7 @@ Videos that answer one clear question and include a strong call to action are se
 
 ## Local SEO Remains the Most Cost-Effective Channel
 
-Over 80% of legal searches have local intent. That means optimizing your law firm’s [Google Business Profile](/blog/law-firm-google-business-profile/) and building local backlinks can yield higher ROI than national campaigns.
+Over 80% of legal searches have local intent. That means optimizing your law firm’s [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) and building local backlinks can yield higher ROI than national campaigns.
 
 Make sure you:
 

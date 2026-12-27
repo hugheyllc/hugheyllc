@@ -16,7 +16,7 @@ How should a real estate law firm market itself? Mostly through the people who m
 
 That makes the referral source the real audience. Agents and lenders refer attorneys who close on time, communicate clearly, return calls and never embarrass them in front of a client. A polished website helps, but it only confirms what the relationship already suggested.
 
-The work breaks into four parts: choose the right partners, give them reasons to remember the firm, stay inside the ethics rules, and measure which relationships actually produce files. For the broader view of who sends work to which practice area, see [industry-specific referral sources](/blog/2026-07-26-industry-specific-referral-sources-who-sends-your-practice-a/).
+The work breaks into four parts: choose the right partners, give them reasons to remember the firm, stay inside the ethics rules, and measure which relationships actually produce files. For the broader view of who sends work to which practice area, see [industry-specific referral sources](/blog/industry-specific-referral-sources-who-sends-your-practice-a/).
 
 ## Who Actually Sends Real Estate Legal Work?
 

@@ -64,13 +64,13 @@ Test your form pages specifically. Run them through Google PageSpeed Insights an
 
 Form performance also intersects with form design. A fast-loading bad form still won't convert. If you haven't looked at [conversion rate optimization for your law firm contact forms](/blog/law-firm-form-optimization/), do that in parallel with the speed work. The two compound each other.
 
-And if you don't have proper tracking in place to measure where users are dropping off, you're fixing problems blind. [Advanced conversion tracking](/blog/advanced-conversion-tracking-law-firms/) will show you exactly where the friction lives — whether it's load time, form length, or something else entirely.
+And if you don't have proper tracking in place to measure where users are dropping off, you're fixing problems blind. [Advanced conversion tracking](/blog/law-firm-marketing-roi-tracking/) will show you exactly where the friction lives — whether it's load time, form length, or something else entirely.
 
 ## Mobile Makes Everything Worse
 
 Most of your traffic is on mobile. Mobile networks are slower than broadband. Mobile processors are slower than desktop CPUs. Everything that's a minor issue on desktop becomes a serious problem on a phone.
 
-Google's mobile-first indexing means your mobile experience is your primary experience in Google's eyes. If your site isn't genuinely fast on mobile — not just technically responsive, but actually fast — you're losing both rankings and conversions simultaneously. The [mobile-first indexing requirements for law firm websites](/blog/law-firm-mobile-first-indexing-seo/) deserve their own audit, but speed is central to that conversation.
+Google's mobile-first indexing means your mobile experience is your primary experience in Google's eyes. If your site isn't genuinely fast on mobile — not just technically responsive, but actually fast — you're losing both rankings and conversions simultaneously. The [mobile-first indexing requirements for law firm websites](/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/) deserve their own audit, but speed is central to that conversation.
 
 ## What a Real Speed Optimization Process Looks Like
 

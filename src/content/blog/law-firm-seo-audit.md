@@ -48,7 +48,7 @@ Internal links distribute ranking authority across your site and help Google und
 
 ## 8. Local SEO Signals
 
-For law firms targeting local clients, check: Is your [Google Business Profile](/blog/law-firm-google-business-profile/) fully optimized with correct categories, business hours, and a complete description? Is your NAP (Name, Address, Phone) consistent across your website, GBP, and major directories? Do your practice area pages include location-specific content? We covered the full local SEO checklist in our [local SEO guide for law firms](/blog/local-seo-law-firms/).
+For law firms targeting local clients, check: Is your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) fully optimized with correct categories, business hours, and a complete description? Is your NAP (Name, Address, Phone) consistent across your website, GBP, and major directories? Do your practice area pages include location-specific content? We covered the full local SEO checklist in our [local SEO guide for law firms](/blog/local-seo-law-firms/).
 
 ## 9. Backlink Profile Quality
 

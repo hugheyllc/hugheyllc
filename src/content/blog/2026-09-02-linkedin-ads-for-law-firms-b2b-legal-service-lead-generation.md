@@ -27,7 +27,7 @@ Lead Gen Forms are particularly effective for law firms because they pre-populat
 
 ## Targeting: The Make-or-Break Factor
 
-I've detailed the importance of audience specificity in [Thought Leadership on LinkedIn](/blog/legal-thought-leadership-on-linkedin/), but it applies equally to paid campaigns. Your organic and paid LinkedIn strategies should be targeting the same people — the difference is that ads let you reach them even when they're not already following you.
+I've detailed the importance of audience specificity in [Thought Leadership on LinkedIn](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), but it applies equally to paid campaigns. Your organic and paid LinkedIn strategies should be targeting the same people — the difference is that ads let you reach them even when they're not already following you.
 
 For B2B legal services, I typically recommend building your audience around a combination of job function, seniority level, and either company size or industry. A firm handling M&A work might target CFOs and CEOs at companies with 200 to 1,000 employees in specific industries. A labor and employment firm might target HR directors and VPs of People Operations. The more specific you get, the less you spend on clicks from people who will never become clients.
 
@@ -53,7 +53,7 @@ For bidding strategy, I generally recommend starting with Maximum Delivery and m
 
 LinkedIn Ads work best when they're not operating in isolation. They're a top-of-funnel and mid-funnel tool — which means the leads you generate need somewhere to go. That means you need a follow-up sequence, a CRM, and frankly a sales culture that knows how to nurture a warm lead without being pushy.
 
-This connects directly to something I explored in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors/) — the principle that B2B legal marketing works best when it operates inside a relationship-oriented system. LinkedIn Ads can open a door, but your intake process, your follow-up emails, and your attorneys' responsiveness are what actually convert interest into clients.
+This connects directly to something I explored in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors-a/) — the principle that B2B legal marketing works best when it operates inside a relationship-oriented system. LinkedIn Ads can open a door, but your intake process, your follow-up emails, and your attorneys' responsiveness are what actually convert interest into clients.
 
 Most firms I've worked with see the best results when LinkedIn Ads are paired with a retargeting strategy — serving ads to people who visited your website but didn't convert, or to people who engaged with your organic content. That warm audience is far more likely to take a next step than a cold one.
 

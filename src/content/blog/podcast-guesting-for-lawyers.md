@@ -32,7 +32,7 @@ There is also a credibility difference. A statement on your own site is self-des
 
 Audience fit beats audience size. A podcast with 800 listeners who are all general counsels is worth more to a business litigation firm than a show with 50,000 general listeners. Match the show to who hires or refers your firm:
 
-- **Referral sources.** Shows for accountants, financial advisors, real estate agents, physicians or HR leaders reach the professionals who send clients. The [industry-specific referral sources](/blog/2026-07-26-industry-specific-referral-sources-who-sends-your-practice-a/) your practice already depends on are the first place to look.
+- **Referral sources.** Shows for accountants, financial advisors, real estate agents, physicians or HR leaders reach the professionals who send clients. The [industry-specific referral sources](/blog/industry-specific-referral-sources-who-sends-your-practice-a/) your practice already depends on are the first place to look.
 - **Client communities.** Business owner, founder, family caregiver, contractor or local community shows reach potential clients before they have a legal problem.
 - **Legal industry shows.** Shows for other lawyers help with co-counsel and referral relationships, but they rarely reach buyers.
 - **Local media.** Regional business and community podcasts carry local relevance that national shows lack.

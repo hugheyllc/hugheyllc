@@ -26,7 +26,7 @@ Here's the direct path forward.
 
 Google doesn't reveal the exact ranking weight it gives to review quantity and recency, but [Google's own guidance on Business Profiles](https://support.google.com/business/answer/2912346) confirms that prominence and engagement signals influence local rankings—and the pattern is unmistakable across verticals. A law firm with 8 reviews and a 4.8 rating consistently outranks a competitor with 2 reviews at 4.9 in the same market.
 
-More important: the first interaction most potential clients have with your firm is that [Google Business Profile](/blog/law-firm-google-business-profile/). They see your phone number, your hours, your address, and your reviews—all before they click to your website. If that profile looks dormant (last review was 18 months ago), they've already made a judgment.
+More important: the first interaction most potential clients have with your firm is that [Google Business Profile](/blog/google-business-profile-law-firm-optimization/). They see your phone number, your hours, your address, and your reviews—all before they click to your website. If that profile looks dormant (last review was 18 months ago), they've already made a judgment.
 
 In my experience, [personal injury](/blog/personal-injury-law-firm-marketing/) and family law firms see the biggest ROI from review generation. Those are high-consideration purchases. People are actively comparing three firms. One extra review per month—compounded over a year—shifts the decision matrix noticeably.
 

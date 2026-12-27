@@ -88,7 +88,7 @@ Both systems — local SEO and reviews — work together. [The Playbook Bundle g
 ### Related Reading
 
 - [How Tampa Law Firms Are Winning the Google Local Pack in 2026](/blog/tampa-law-firms-winning-local-pack/)
-- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/law-firm-google-business-profile/)
+- [The Law Firm Google Business Profile Guide: How to Dominate Local Search in 2025](/blog/google-business-profile-law-firm-optimization/)
 - [Do Law Firms Actually Need an SEO Agency? An Honest Answer](/blog/do-law-firms-need-seo-agency/)
 - [The Hidden ROI of Legal Directories: Why Last-Touch Reporting Is Costing Law Firms Clients](/blog/the-hidden-roi-of-legal-directories-why-last-touch-reporting-is-costing-law-firms-clients/)
 
