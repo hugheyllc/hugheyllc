@@ -52,7 +52,7 @@ or form happens somewhere else.
 
 Standard analytics tools credit the last interaction before a contact. If someone views your Martindale
 
-profile, clicks through to your website, and then calls from your [Google Business Profile](/blog/law-firm-google-business-profile/) or a saved number,
+profile, clicks through to your website, and then calls from your [Google Business Profile](/blog/google-business-profile-law-firm-optimization/) or a saved number,
 
 Martindale gets no credit. The same is true for Avvo and FindLaw. Over time, this creates the impression that
 

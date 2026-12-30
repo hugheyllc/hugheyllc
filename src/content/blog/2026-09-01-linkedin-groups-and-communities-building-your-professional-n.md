@@ -17,7 +17,7 @@ LinkedIn Groups and Communities are one of the most underutilized tools in a law
 
 In my experience, most law firms either ignore LinkedIn Groups entirely or join them and never do anything with them. They create a profile, maybe request to join a couple of groups, and then treat those memberships the same way they treat a Chamber of Commerce card — something to have, but nothing to act on. That's a missed opportunity of the first order.
 
-The firms that actually use Groups well understand something important: participation is the product. It's not enough to be in the room. You have to contribute. As I covered in [Thought Leadership on LinkedIn for Lawyers](/blog/legal-thought-leadership-on-linkedin/), the platform rewards attorneys who share genuine perspective — not just polished press releases — and Groups amplify that dynamic because the audience is smaller, more focused, and more likely to engage with substance.
+The firms that actually use Groups well understand something important: participation is the product. It's not enough to be in the room. You have to contribute. As I covered in [Thought Leadership on LinkedIn for Lawyers](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), the platform rewards attorneys who share genuine perspective — not just polished press releases — and Groups amplify that dynamic because the audience is smaller, more focused, and more likely to engage with substance.
 
 ## Choosing the Right Groups (This Part Actually Matters)
 
@@ -33,7 +33,7 @@ This is where most attorneys get it wrong. They join a group and immediately sta
 
 Instead, I always recommend what I call "value-first participation." Answer questions. Offer frameworks for thinking about problems. When someone in a CFO group asks about the risks of a particular deal structure, a business attorney who weighs in with a clear, non-salesy explanation of the issues has done more for their visibility than any LinkedIn ad could accomplish. You're not hiding the fact that you're a lawyer — your profile makes that obvious — but you're leading with help rather than hustle.
 
-This approach mirrors the strategy I outlined in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors/), where the whole premise is that the most durable professional relationships are built on demonstrated competence and genuine generosity, not transactional pitching. The same dynamic plays out inside LinkedIn Groups.
+This approach mirrors the strategy I outlined in [Strategic Partnerships With Accountants and Financial Advisors](/blog/strategic-partnerships-with-accountants-financial-advisors-a/), where the whole premise is that the most durable professional relationships are built on demonstrated competence and genuine generosity, not transactional pitching. The same dynamic plays out inside LinkedIn Groups.
 
 ## Building Your Own Group vs. Joining Existing Ones
 
@@ -57,7 +57,7 @@ Accumulating connections is not the goal. Conversations are the goal. Once you'v
 
 This is where many attorneys lose the thread. They make the connection, celebrate it mentally, and then never follow up. I always recommend a simple practice: every week, identify two or three people from your recent Group activity or connection requests and send them a brief, genuine follow-up message. Not a pitch. A comment on something they posted, a resource you thought they'd find useful, or a question about their work.
 
-As I discussed in [Building a Referral Network From Scratch](/blog/referral-network-from-scratch-law-firm/), consistent, low-pressure follow-through is what separates attorneys who have robust referral networks from those who are always starting over. LinkedIn Groups are simply a scalable way to continuously add quality people to the top of that process.
+As I discussed in [Building a Referral Network From Scratch](/blog/industry-specific-referral-sources-who-sends-your-practice-a/), consistent, low-pressure follow-through is what separates attorneys who have robust referral networks from those who are always starting over. LinkedIn Groups are simply a scalable way to continuously add quality people to the top of that process.
 
 ## Making This Sustainable
 

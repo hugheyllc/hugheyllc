@@ -44,7 +44,7 @@ Google's Core Web Vitals are specific metrics that directly measure user experie
 
 **Interaction to Next Paint (INP)** measures responsiveness when users interact with your page. If someone taps your "Free Consultation" button and nothing happens for several seconds, that's a failed interaction that both Google and your potential client will penalize you for.
 
-You can check your Core Web Vitals through Google Search Console or PageSpeed Insights. Many law firms that [invest in their digital presence](https://hugheyllc.com/law-firm-digital-marketing/) never actually audit these technical fundamentals.
+You can check your Core Web Vitals through Google Search Console or PageSpeed Insights. Many law firms that [invest in their digital presence](/services/) never actually audit these technical fundamentals.
 
 ## Common Mobile UX Problems on Law Firm Websites
 
@@ -64,7 +64,7 @@ Having a responsive design—one that adapts to different screen sizes—is the 
 
 A responsive site can still load slowly. It can still present content in a confusing hierarchy. It can still serve massive image files that drain data and battery. Responsive design addresses layout. True mobile optimization addresses performance, usability, and conversion.
 
-Law firms that take [their website strategy seriously](https://hugheyllc.com/law-firm-website-design/) go beyond responsive templates. They optimize image compression, implement lazy loading, minimize JavaScript, and test every conversion pathway on actual mobile devices—not just browser simulators.
+Law firms that take [their website strategy seriously](/blog/how-to-choose-law-firm-website-design-company/) go beyond responsive templates. They optimize image compression, implement lazy loading, minimize JavaScript, and test every conversion pathway on actual mobile devices—not just browser simulators.
 
 ## How to Audit Your Law Firm's Mobile Experience
 
@@ -76,13 +76,13 @@ Start with these steps:
 
 **Check Google Search Console.** The Mobile Usability report flags specific pages with issues like text too small to read, clickable elements too close together, and content wider than the screen.
 
-**Review your analytics.** Compare bounce rates between mobile and desktop users. If mobile bounce rates are significantly higher, your mobile experience is underperforming. A [strong SEO strategy](https://hugheyllc.com/law-firm-seo/) accounts for these behavioral signals.
+**Review your analytics.** Compare bounce rates between mobile and desktop users. If mobile bounce rates are significantly higher, your mobile experience is underperforming. A [strong SEO strategy](/services/always-publishing-always-ranking/) accounts for these behavioral signals.
 
 ## Speed Is a Ranking Factor and a Trust Signal
 
 Page speed isn't just a technical SEO concern. For law firms, it's a trust signal. A slow, clunky site communicates something about your firm—whether that perception is fair or not.
 
-Studies consistently show that the majority of mobile users will abandon a page that takes more than three seconds to load. In legal services, where trust is paramount and [competition for visibility](https://hugheyllc.com/legal-marketing/) is intense, you cannot afford to be the slow-loading option.
+Studies consistently show that the majority of mobile users will abandon a page that takes more than three seconds to load. In legal services, where trust is paramount and [competition for visibility](/services/) is intense, you cannot afford to be the slow-loading option.
 
 Common speed killers on law firm sites include unoptimized images, excessive third-party scripts (live chat widgets, tracking pixels, social media embeds), render-blocking CSS and JavaScript, and cheap hosting with slow server response times.
 

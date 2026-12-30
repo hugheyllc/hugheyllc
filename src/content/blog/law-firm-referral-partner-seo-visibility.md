@@ -81,7 +81,7 @@ Here's the short version of what a referral-partner SEO strategy actually looks 
 - **Create an attorney referral section** on your site — explain how you work with referring counsel, what happens to their client, how you communicate during representation. This builds trust before a phone call happens.
 - **Develop professional-register content** — bar journal articles, CLE content, commentary on significant decisions in your practice area. This gets indexed, gets linked to, and signals credibility to peers. It also supports [your broader link-building strategy](/blog/law-firm-link-building-strategy/).
 - **Claim and complete every professional profile** — Avvo, Martindale, state bar directories, LinkedIn. These are where attorneys search when they're vetting referral destinations.
-- **Measure the right things** — referral traffic from professional networks, contact form submissions that mention referrals, LinkedIn profile visits from legal professionals. Standard consumer metrics won't capture this. [Advanced conversion tracking for law firms](/blog/advanced-conversion-tracking-law-firms/) gives you a framework for measuring channels that Google Analytics alone won't surface.
+- **Measure the right things** — referral traffic from professional networks, contact form submissions that mention referrals, LinkedIn profile visits from legal professionals. Standard consumer metrics won't capture this. [Advanced conversion tracking for law firms](/blog/law-firm-marketing-roi-tracking/) gives you a framework for measuring channels that Google Analytics alone won't surface.
 
 ## The Bottom Line
 

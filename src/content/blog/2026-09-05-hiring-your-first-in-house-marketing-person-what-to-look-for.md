@@ -37,7 +37,7 @@ Here are the core competencies I look for:
 
 The resume tells you what someone has done. The interview tells you whether they can do it here. I always recommend giving candidates a practical scenario during the interview process — something like: "One of our partners wants to grow her estate planning practice. Walk me through how you'd approach that in the first ninety days."
 
-What you're listening for is process. Do they ask clarifying questions? Do they think about the attorney's existing relationships before reaching for advertising? Do they mention content, referral development, and thought leadership — or do they go straight to paid digital? As I've written about in [Thought Leadership on LinkedIn](/blog/legal-thought-leadership-on-linkedin/), an attorney's personal presence and credibility online is often the highest-ROI marketing activity a firm can invest in. Your marketing hire should already believe that and be able to articulate why.
+What you're listening for is process. Do they ask clarifying questions? Do they think about the attorney's existing relationships before reaching for advertising? Do they mention content, referral development, and thought leadership — or do they go straight to paid digital? As I've written about in [Thought Leadership on LinkedIn](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), an attorney's personal presence and credibility online is often the highest-ROI marketing activity a firm can invest in. Your marketing hire should already believe that and be able to articulate why.
 
 Also pay attention to how they talk about attorneys. Candidates who express frustration with professionals who "don't get marketing" or "won't cooperate" are waving a red flag. The best law firm marketers I've ever seen treat attorney buy-in as their job to earn, not a problem to complain about.
 
@@ -53,7 +53,7 @@ That said, if your firm already has a specific growth problem — say, you're ge
 
 One area that separates strong candidates from great ones is their understanding of referral-based business development. Most law firm revenue still flows through relationships — other attorneys, accountants, financial advisors, and longtime clients who send business your way. Your marketing hire needs to appreciate that ecosystem and know how to support it.
 
-As I've laid out in [Building an Internal Referral Program](/blog/building-an-internal-referral-program-law-firm/), your own team is often the best source of new business, and a savvy marketing person will know how to systematize those internal conversations so opportunities don't fall through the cracks. Candidates who think only in terms of external campaigns — ads, SEO, social — miss half the picture.
+As I've laid out in [Building an Internal Referral Program](/blog/internal-referral-program-law-firm/), your own team is often the best source of new business, and a savvy marketing person will know how to systematize those internal conversations so opportunities don't fall through the cracks. Candidates who think only in terms of external campaigns — ads, SEO, social — miss half the picture.
 
 ## Red Flags to Watch For
 

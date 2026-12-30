@@ -27,7 +27,7 @@ Your content strategy has to align with that behavior. If your website only talk
 
 ## Build Content Around Real Questions
 
-The most effective bankruptcy attorneys I've worked with have built robust content libraries around debtor questions. As I covered in [Building an Internal Referral Program](/blog/building-an-internal-referral-program-law-firm/), your content strategy should be built to answer the questions your ideal clients are asking — and for bankruptcy, those questions are very specific. Think pages dedicated to:
+The most effective bankruptcy attorneys I've worked with have built robust content libraries around debtor questions. As I covered in [Building an Internal Referral Program](/blog/internal-referral-program-law-firm/), your content strategy should be built to answer the questions your ideal clients are asking — and for bankruptcy, those questions are very specific. Think pages dedicated to:
 
 - What happens to your car in Chapter 7
 - How the automatic stay works

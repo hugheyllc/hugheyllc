@@ -1,13 +1,30 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import fs from 'node:fs';
+import path from 'node:path';
+import matter from 'gray-matter';
+import { cleanPostHtml } from './src/lib/clean-post-html.mjs';
+
+// Real "last changed" dates for the sitemap, taken from each post's own dates.
+// Google ignores lastmod when every page claims to have changed today.
+const lastmodByPath = new Map();
+for (const section of ['blog', 'insights']) {
+  const dir = path.join(process.cwd(), 'src/content', section);
+  for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+    const { data } = matter(fs.readFileSync(path.join(dir, file), 'utf8'));
+    const changed = new Date(data.updated_date ?? data.date ?? NaN);
+    if (Number.isNaN(changed.getTime())) continue;
+    lastmodByPath.set(`/${section}/${data.slug ?? file.replace(/\.md$/, '')}/`, changed.toISOString().split('T')[0]);
+  }
+}
 
 export default defineConfig({
   site: 'https://hugheyllc.com',
   integrations: [
     sitemap({
       serialize(item) {
-        // Add lastmod and priority hints for all sitemap entries
-        item.lastmod = new Date().toISOString().split('T')[0];
+        const lastmod = lastmodByPath.get(new URL(item.url).pathname);
+        if (lastmod) item.lastmod = lastmod;
         if (item.url === 'https://hugheyllc.com/') {
           item.changefreq = 'weekly';
           item.priority = 1.0;
@@ -41,10 +58,13 @@ export default defineConfig({
           'https://hugheyllc.com/client-requests/',
           'https://hugheyllc.com/admin/client-requests/',
         ];
-        return !exclude.includes(page);
+        return !exclude.includes(page) && !new URL(page).pathname.startsWith('/admin');
       },
     }),
   ],
+  markdown: {
+    rehypePlugins: [cleanPostHtml],
+  },
   output: 'static',
   trailingSlash: 'always',
   build: {

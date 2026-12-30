@@ -49,7 +49,7 @@ Segmentation does not require a survey or a new software platform. It requires a
 1. **Export two to three years of closed matters** from the practice management system, including matter type, fees collected, original lead source and intake date.
 2. **Add intake notes** that capture the trigger event and who made the first contact. If intake staff do not record this, start now; it is the single most useful field for segmentation.
 3. **Group the matters** by value band, trigger and decision maker. Look for clusters that share a source and a fee range.
-4. **Calculate value and cost for each cluster.** [Client lifetime value](/blog/2026-07-10-how-to-calculate-client-lifetime-value/) shows what a segment is worth over time, including referrals and repeat work, and [cost per retained client](/blog/cost-per-retained-client-law-firm/) shows what it costs to acquire.
+4. **Calculate value and cost for each cluster.** [Client lifetime value](/blog/how-to-calculate-client-lifetime-value-law-firms/) shows what a segment is worth over time, including referrals and repeat work, and [cost per retained client](/blog/cost-per-retained-client-law-firm/) shows what it costs to acquire.
 5. **Keep three to five segments.** More than that and the firm cannot write distinct messaging or fund distinct campaigns.
 
 The output is a short table: segment, typical value, typical source, typical timeline and the questions those prospects ask. That table, not a fictional persona with a stock photo, is the working document for legal marketing personas.

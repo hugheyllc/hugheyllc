@@ -28,7 +28,7 @@ Here are seven agency problems I see repeatedly — and how to avoid each one.
 
 Many agencies send monthly reports filled with vanity metrics: impressions, clicks, and traffic numbers stripped of any meaningful context. They look impressive in a PDF but tell you nothing about whether the phone is ringing with qualified leads.
 
-What to watch for: Ask for conversion data tied to actual intake outcomes. If the agency can't or won't connect their reporting to leads and signed cases, that's a red flag. You need to know [what marketing metrics actually matter for law firms](https://hugheyllc.com/law-firm-marketing-metrics/) and hold your agency to those standards.
+What to watch for: Ask for conversion data tied to actual intake outcomes. If the agency can't or won't connect their reporting to leads and signed cases, that's a red flag. You need to know [what marketing metrics actually matter for law firms](/blog/law-firm-marketing-roi-metrics/) and hold your agency to those standards.
 
 ## 2. Cookie-Cutter Strategy
 
@@ -52,7 +52,7 @@ Before signing anything, confirm in writing that you own your website, your doma
 
 You shouldn't have to chase your agency for updates. If emails go unanswered for days, if your point of contact keeps changing, or if you can't get a straight answer about what's being done on your account, you have a communication problem that will eventually become a performance problem.
 
-Establish communication expectations upfront: who your contact is, how often you'll meet, and what the expected response time is. As I've written about in the context of [building a law firm marketing plan](https://hugheyllc.com/law-firm-marketing-plan/), accountability structures aren't optional — they're what separate functional marketing from wasted budget.
+Establish communication expectations upfront: who your contact is, how often you'll meet, and what the expected response time is. As I've written about in the context of [building a law firm marketing plan](/services/strategic-marketing-for-law-firms/), accountability structures aren't optional — they're what separate functional marketing from wasted budget.
 
 ## 6. No Understanding of Legal Ethics and Compliance
 
@@ -64,7 +64,7 @@ Your agency needs to understand the basics of legal advertising compliance in yo
 
 An agency that leads with "we'll get you on the first page of Google" or "we'll run Facebook ads" is selling tactics. Tactics matter, but only inside a coherent strategy tied to your firm's business goals.
 
-Before any campaign launches, you should have clarity on the overall approach: who you're targeting, through what channels, with what messaging, measured by what outcomes. Understanding [how law firm SEO fits into a broader marketing strategy](https://hugheyllc.com/law-firm-seo/) helps you evaluate whether your agency is thinking strategically or just checking boxes.
+Before any campaign launches, you should have clarity on the overall approach: who you're targeting, through what channels, with what messaging, measured by what outcomes. Understanding [how law firm SEO fits into a broader marketing strategy](/services/always-publishing-always-ranking/) helps you evaluate whether your agency is thinking strategically or just checking boxes.
 
 ## How to Protect Yourself Before You Hire
 
@@ -82,7 +82,7 @@ Before hiring any agency, do the following:
 
 When it works, an agency relationship is a genuine partnership. You get clear reporting tied to business outcomes. You understand what's being done and why. Strategy adapts based on data, not guesswork. And you never feel like you're in the dark about where your money is going.
 
-The firms that get the most from their marketing spend aren't necessarily the ones spending the most. They're the ones who chose the right partner and built the right [accountability framework around their investment](https://hugheyllc.com/law-firm-marketing-budget/).
+The firms that get the most from their marketing spend aren't necessarily the ones spending the most. They're the ones who chose the right partner and built the right [accountability framework around their investment](/blog/law-firm-marketing-budget/).
 
 Most agency problems are avoidable — if you know what to look for before you sign.
 

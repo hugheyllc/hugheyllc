@@ -58,7 +58,7 @@ PI firms are typically better at advertising than other practice areas, but that
 What to do:
 - Start your winter campaigns before Thanksgiving. Accidents spike around that holiday and don't let up until after New Year's.
 - Build or refresh location-specific landing pages in October and April so they've had time to index and accumulate signals before traffic peaks. [Technical SEO elements that law firms overlook](/blog/technical-seo-law-firms-overlooked/) — like page speed, schema markup, and proper canonicalization — matter more on high-competition PI landing pages than almost anywhere else.
-- Track what actually converts, not just what generates clicks. If you're not measuring phone calls, form fills, and chat completions separately, you don't know which campaigns are producing cases. [Conversion tracking for law firms goes well beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/) and most PI firms are flying half-blind on this.
+- Track what actually converts, not just what generates clicks. If you're not measuring phone calls, form fills, and chat completions separately, you don't know which campaigns are producing cases. [Conversion tracking for law firms goes well beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/) and most PI firms are flying half-blind on this.
 
 ## The Infrastructure Question
 
@@ -71,7 +71,7 @@ Seasonal campaigns fail for one of two reasons: bad timing or bad infrastructure
 
 If someone clicks your ad, arrives at your page, and encounters friction — a slow load, a confusing form, no visible social proof — they leave. You paid for that click. The money is gone. [Optimizing law firm contact forms for conversion](/blog/law-firm-form-optimization/) is one of the highest-leverage fixes available before a seasonal push, and it takes less time than redesigning a page.
 
-While you're at it, make sure your site is actually functional on mobile devices. [Mobile-first indexing affects how Google ranks law firm websites](/blog/law-firm-mobile-first-indexing-seo/), and a significant chunk of your seasonal searchers are on phones in stressful situations. A site that works poorly on mobile isn't just bad UX — it's an SEO problem.
+While you're at it, make sure your site is actually functional on mobile devices. [Mobile-first indexing affects how Google ranks law firm websites](/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/), and a significant chunk of your seasonal searchers are on phones in stressful situations. A site that works poorly on mobile isn't just bad UX — it's an SEO problem.
 
 ## Building a Content Calendar That Supports Seasonal Demand
 

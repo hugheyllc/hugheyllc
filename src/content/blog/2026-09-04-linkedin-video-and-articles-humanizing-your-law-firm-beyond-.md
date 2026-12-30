@@ -27,13 +27,13 @@ LinkedIn's native video also gets preferential treatment in the algorithm, which
 
 LinkedIn articles are one of the most underutilized tools in law firm marketing, and I genuinely don't understand why more firms aren't using them. Unlike text posts, articles are indexed by search engines and live permanently on your profile. They position you as a thought leader in a way that a quick post simply cannot. A well-written article on, say, the estate planning implications of a recent tax change, or what business owners need to know about non-compete law in your state, tells readers something important: this person has done the thinking, not just the tweeting.
 
-As I explored in [Thought Leadership on LinkedIn for Lawyers](/blog/thought-leadership-on-linkedin-for-lawyers/), the firms that use the platform most effectively treat it as a publishing channel, not just a networking tool. That mindset shift changes everything about how you approach content. Instead of asking "what should I post today," you start asking "what do I know that would genuinely help my target audience make a better decision?" That's the question that leads to article-worthy content.
+As I explored in [Thought Leadership on LinkedIn for Lawyers](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/), the firms that use the platform most effectively treat it as a publishing channel, not just a networking tool. That mindset shift changes everything about how you approach content. Instead of asking "what should I post today," you start asking "what do I know that would genuinely help my target audience make a better decision?" That's the question that leads to article-worthy content.
 
 ## Combining Video and Articles Into a Content Rhythm
 
 Here's a practical approach I recommend to many of the firms I work with: pair a short video with a longer article on the same topic. Record a two-minute video explaining the key points of a legal issue, then write a 600-900 word article that goes deeper. Post the video first to generate attention, then follow up a few days later with the article for the people who want more detail. This approach serves different kinds of learners and creates multiple touchpoints around a single idea.
 
-This also integrates naturally with a broader content strategy. If you've already built out a blog on your firm's website, LinkedIn articles can serve as a companion channel — adapting existing content for a professional audience rather than starting from scratch. I've talked about the importance of a coordinated content approach in pieces like [Law Firm Blog Strategy](/blog/law-firm-blog-strategy-content-that-converts/), because the firms that gain the most traction are almost never doing one thing in isolation. Everything works better when it reinforces everything else.
+This also integrates naturally with a broader content strategy. If you've already built out a blog on your firm's website, LinkedIn articles can serve as a companion channel — adapting existing content for a professional audience rather than starting from scratch. I've talked about the importance of a coordinated content approach in pieces like [Law Firm Blog Strategy](/blog/law-firm-content-marketing-strategy/), because the firms that gain the most traction are almost never doing one thing in isolation. Everything works better when it reinforces everything else.
 
 ## The Human Element Is the Strategy
 
@@ -41,7 +41,7 @@ There's a temptation in law firm marketing to keep everything at arm's length �
 
 Clients hire lawyers they trust, and they trust people they feel they know. Video and articles are simply the most efficient tools LinkedIn offers for creating that sense of knowing someone. A managing partner who posts a short video explaining their philosophy on client communication is doing more for new business development than a dozen text posts about the firm's latest accolade. Authenticity isn't a risk — it's the whole point.
 
-This connects to something I've written about in [Personal Branding for Lawyers on LinkedIn](/blog/personal-branding-for-lawyers-on-linkedin/): your individual attorneys are your firm's most powerful marketing assets. Their voices, personalities, and expertise are what differentiate you from every other firm with a similar practice area and similar credentials.
+This connects to something I've written about in [Personal Branding for Lawyers on LinkedIn](/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/): your individual attorneys are your firm's most powerful marketing assets. Their voices, personalities, and expertise are what differentiate you from every other firm with a similar practice area and similar credentials.
 
 ## Getting Started Without Overthinking It
 

@@ -10,12 +10,12 @@ const featuredInsights = insights.slice(0, 3);
     <div class="insights-header">
       <span class="insights-eyebrow">Strategic Guides</span>
       <h2 class="insights-title">Learn From Our Experience</h2>
-      <a href="/insights" class="insights-cta">View All Insights →</a>
+      <a href="/insights/" class="insights-cta">View All Insights →</a>
     </div>
 
     <div class="insights-grid">
       {featuredInsights.map((insight, i) => (
-        <a href={`/insights/${insight.data.slug}`} class={`insight-card rx${i === 0 ? 'l' : i === 1 ? '' : 'r'} d${i + 1}`}>
+        <a href={`/insights/${insight.data.slug}/`} class={`insight-card rx${i === 0 ? 'l' : i === 1 ? '' : 'r'} d${i + 1}`}>
           <h3>{insight.data.title}</h3>
           <p>{insight.data.excerpt}</p>
           <div class="insight-arrow">Read →</div>

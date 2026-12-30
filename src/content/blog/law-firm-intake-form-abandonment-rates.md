@@ -74,7 +74,7 @@ This is not a trick. It's just better UX. Your prospects aren't being manipulate
 
 If you do not know your current form completion rate, you are flying blind. You need to know how many people land on the page with your intake form, how many start filling it out, and how many actually submit it. The gap between those numbers is your abandonment rate, and if you've never measured it, it is almost certainly worse than you expect.
 
-[Proper conversion tracking for law firms goes well beyond basic Google Analytics setup](/blog/advanced-conversion-tracking-law-firms/) — you need event tracking on form starts, field-level drop-off data if possible, and submission confirmation tagging that ties back to your ad spend. If you're running paid search and your intake form is broken, you are paying to drive traffic into a leaking bucket. [The most common PPC mistakes law firms make](/blog/law-firm-ppc-mistakes/) get amplified tenfold when the destination form is the problem.
+[Proper conversion tracking for law firms goes well beyond basic Google Analytics setup](/blog/law-firm-marketing-roi-tracking/) — you need event tracking on form starts, field-level drop-off data if possible, and submission confirmation tagging that ties back to your ad spend. If you're running paid search and your intake form is broken, you are paying to drive traffic into a leaking bucket. [The most common PPC mistakes law firms make](/blog/law-firm-ppc-mistakes/) get amplified tenfold when the destination form is the problem.
 
 ## What to Test First
 
@@ -92,4 +92,4 @@ Your intake form is the last gate between a prospect and a client. Right now, it
 
 If you want a second set of eyes on what your forms are actually doing — and what a minimal, conversion-optimized alternative looks like for your specific practice — [reach out at /contact/](/contact/). We'll look at the data and give you a straight answer.
 
-*Related: [Conversion Rate Optimization for Law Firm Contact Forms](/blog/law-firm-form-optimization/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/)*
+*Related: [Conversion Rate Optimization for Law Firm Contact Forms](/blog/law-firm-form-optimization/) | [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/)*

@@ -34,107 +34,107 @@
     },
     {
       "source": "/blog/case-study/:slug",
-      "destination": "/blog/:slug",
+      "destination": "/blog/:slug/",
       "permanent": true
     },
     {
       "source": "/case-studies/:slug",
-      "destination": "/blog/:slug",
+      "destination": "/blog/:slug/",
       "permanent": true
     },
     {
       "source": "/testimonials",
-      "destination": "/about",
+      "destination": "/about/",
       "permanent": true
     },
     {
       "source": "/team",
-      "destination": "/about",
+      "destination": "/about/",
       "permanent": true
     },
     {
       "source": "/portfolio",
-      "destination": "/blog",
+      "destination": "/blog/",
       "permanent": true
     },
     {
       "source": "/news",
-      "destination": "/blog",
+      "destination": "/blog/",
       "permanent": true
     },
     {
-      "source": "/category/:category",
-      "destination": "/blog",
+      "source": "/category/(.*)",
+      "destination": "/blog/",
       "permanent": true
     },
     {
-      "source": "/tag/:tag",
-      "destination": "/blog",
+      "source": "/tag/(.*)",
+      "destination": "/blog/",
       "permanent": true
     },
     {
       "source": "/our-services",
-      "destination": "/services",
+      "destination": "/services/",
       "permanent": true
     },
     {
       "source": "/service/:service",
-      "destination": "/services/:service",
+      "destination": "/services/:service/",
       "permanent": true
     },
     {
       "source": "/about-us",
-      "destination": "/about",
+      "destination": "/about/",
       "permanent": true
     },
     {
       "source": "/contact-us",
-      "destination": "/contact",
+      "destination": "/contact/",
       "permanent": true
     },
     {
       "source": "/request-consultation",
-      "destination": "/contact",
+      "destination": "/contact/",
       "permanent": true
     },
     {
       "source": "/get-started",
-      "destination": "/contact",
+      "destination": "/contact/",
       "permanent": true
     },
     {
       "source": "/schedule-call",
-      "destination": "/contact",
+      "destination": "/contact/",
       "permanent": true
     },
     {
       "source": "/locations/:location",
-      "destination": "/location",
+      "destination": "/location/",
       "permanent": true
     },
     {
       "source": "/office",
-      "destination": "/location",
+      "destination": "/location/",
       "permanent": true
     },
     {
       "source": "/blog/feed",
-      "destination": "/blog",
+      "destination": "/blog/",
       "permanent": true
     },
     {
       "source": "/wp-admin",
-      "destination": "/admin",
+      "destination": "/admin/",
       "permanent": true
     },
     {
       "source": "/wp-login.php",
-      "destination": "/admin",
+      "destination": "/admin/",
       "permanent": true
     },
     {
-      "source": "/index.php/:path*",
-      "destination": "/:path*",
+      "source": "/index.php/(.*)",
+      "destination": "/$1",
       "permanent": true
     },
     {
@@ -249,12 +249,12 @@
     },
     {
       "source": "/click-to-client",
-      "destination": "/blog/click-to-client/",
+      "destination": "/blog/from-ppc-to-profit-mapping-spend-to-revenue-in-your-law-practice/",
       "permanent": true
     },
     {
       "source": "/click-to-client/",
-      "destination": "/blog/click-to-client/",
+      "destination": "/blog/from-ppc-to-profit-mapping-spend-to-revenue-in-your-law-practice/",
       "permanent": true
     },
     {
@@ -389,12 +389,12 @@
     },
     {
       "source": "/how-to-set-manage-your-law-firm-marketing-agency-a-step-by-step-framework-for-accountability-and-roi",
-      "destination": "/blog/how-to-set-manage-your-law-firm-marketing-agency-a-step-by-step-framework-for-accountability-and-roi/",
+      "destination": "/blog/small-firm-aeo-playbook/",
       "permanent": true
     },
     {
       "source": "/how-to-set-manage-your-law-firm-marketing-agency-a-step-by-step-framework-for-accountability-and-roi/",
-      "destination": "/blog/how-to-set-manage-your-law-firm-marketing-agency-a-step-by-step-framework-for-accountability-and-roi/",
+      "destination": "/blog/small-firm-aeo-playbook/",
       "permanent": true
     },
     {
@@ -739,12 +739,12 @@
     },
     {
       "source": "/\\?p=:id",
-      "destination": "/blog",
+      "destination": "/blog/",
       "permanent": true
     },
     {
       "source": "/services/law-firm-marketing",
-      "destination": "/services",
+      "destination": "/services/",
       "permanent": true
     },
     {
@@ -840,6 +840,611 @@
     {
       "source": "/west-palm-beach-law-firm-marketing-consultant/",
       "destination": "/florida/west-palm-beach/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/case-study/:slug/",
+      "destination": "/blog/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/:slug/",
+      "destination": "/blog/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/team/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/news/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/our-services/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/service/:service/",
+      "destination": "/services/:service/",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/request-consultation/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/get-started/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/schedule-call/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/locations/:location/",
+      "destination": "/location/",
+      "permanent": true
+    },
+    {
+      "source": "/office/",
+      "destination": "/location/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/feed/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/",
+      "destination": "/admin/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-google-business-profile",
+      "destination": "/blog/google-business-profile-law-firm-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-google-business-profile/",
+      "destination": "/blog/google-business-profile-law-firm-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/google-business-profile-optimization-for-law-firms-beyond-th",
+      "destination": "/blog/google-business-profile-law-firm-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/google-business-profile-optimization-for-law-firms-beyond-th/",
+      "destination": "/blog/google-business-profile-law-firm-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/advanced-conversion-tracking-law-firms",
+      "destination": "/blog/law-firm-marketing-roi-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/advanced-conversion-tracking-law-firms/",
+      "destination": "/blog/law-firm-marketing-roi-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/strategic-partnerships-with-accountants-financial-advisors",
+      "destination": "/blog/strategic-partnerships-with-accountants-financial-advisors-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/strategic-partnerships-with-accountants-financial-advisors/",
+      "destination": "/blog/strategic-partnerships-with-accountants-financial-advisors-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-23-strategic-partnerships-with-accountants-financial-advisors-a",
+      "destination": "/blog/strategic-partnerships-with-accountants-financial-advisors-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-23-strategic-partnerships-with-accountants-financial-advisors-a/",
+      "destination": "/blog/strategic-partnerships-with-accountants-financial-advisors-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/legal-thought-leadership-on-linkedin",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/legal-thought-leadership-on-linkedin/",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/thought-leadership-on-linkedin-for-lawyers",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/thought-leadership-on-linkedin-for-lawyers/",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/personal-branding-for-lawyers-on-linkedin",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/personal-branding-for-lawyers-on-linkedin/",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/legal-thought-leadership-on-linkedin-how-to-position-your-firm-as-trusted-advisors",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/legal-thought-leadership-on-linkedin-how-to-position-your-firm-as-trusted-advisors/",
+      "destination": "/blog/linkedin-content-strategy-for-attorneys-what-actually-gets-e/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-mobile-first-indexing-seo",
+      "destination": "/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-mobile-first-indexing-seo/",
+      "destination": "/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/building-an-internal-referral-program-law-firm",
+      "destination": "/blog/internal-referral-program-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/building-an-internal-referral-program-law-firm/",
+      "destination": "/blog/internal-referral-program-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/building-an-internal-referral-program-how-to-get-partners-and-staff-generating-leads",
+      "destination": "/blog/internal-referral-program-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/building-an-internal-referral-program-how-to-get-partners-and-staff-generating-leads/",
+      "destination": "/blog/internal-referral-program-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/findlaw-and-martindale-are-directory-listings-still-worth-it",
+      "destination": "/blog/findlaw-martindale-directory-listings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/findlaw-and-martindale-are-directory-listings-still-worth-it/",
+      "destination": "/blog/findlaw-martindale-directory-listings/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-calculate-your-true-cost-per-retained-client",
+      "destination": "/blog/cost-per-retained-client-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-calculate-your-true-cost-per-retained-client/",
+      "destination": "/blog/cost-per-retained-client-law-firm/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-26-industry-specific-referral-sources-who-sends-your-practice-a",
+      "destination": "/blog/industry-specific-referral-sources-who-sends-your-practice-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-26-industry-specific-referral-sources-who-sends-your-practice-a/",
+      "destination": "/blog/industry-specific-referral-sources-who-sends-your-practice-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/referral-network-from-scratch-law-firm",
+      "destination": "/blog/industry-specific-referral-sources-who-sends-your-practice-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/referral-network-from-scratch-law-firm/",
+      "destination": "/blog/industry-specific-referral-sources-who-sends-your-practice-a/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases",
+      "destination": "/blog/personal-injury-marketing-tampa-bay/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/personal-injury-marketing-in-tampa-bay-what-actually-drives-cases/",
+      "destination": "/blog/personal-injury-marketing-tampa-bay/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-08-29-linkedin-networking-for-business-development-turning-connect",
+      "destination": "/blog/linkedin-networking-for-business-development-turning-connect/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-08-29-linkedin-networking-for-business-development-turning-connect/",
+      "destination": "/blog/linkedin-networking-for-business-development-turning-connect/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-law-firms-fire-their-marketing-agency",
+      "destination": "/blog/why-law-firms-fire-marketing-agency/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/why-law-firms-fire-their-marketing-agency/",
+      "destination": "/blog/why-law-firms-fire-marketing-agency/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-website-redesign-seo-preservation",
+      "destination": "/blog/law-firm-website-launch-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-website-redesign-seo-preservation/",
+      "destination": "/blog/law-firm-website-launch-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-schema-markup-implementation",
+      "destination": "/blog/law-firm-schema-markup/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-schema-markup-implementation/",
+      "destination": "/blog/law-firm-schema-markup/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-10-how-to-calculate-client-lifetime-value",
+      "destination": "/blog/how-to-calculate-client-lifetime-value-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-10-how-to-calculate-client-lifetime-value/",
+      "destination": "/blog/how-to-calculate-client-lifetime-value-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-29-contingency-fee-optimization-how-marketing-strategy-changes-",
+      "destination": "/blog/contingency-fee-optimization-how-marketing-strategy-changes-/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/2026-07-29-contingency-fee-optimization-how-marketing-strategy-changes-/",
+      "destination": "/blog/contingency-fee-optimization-how-marketing-strategy-changes-/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/video-content-for-law-firms",
+      "destination": "/blog/law-firm-video-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/video-content-for-law-firms/",
+      "destination": "/blog/law-firm-video-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agency-vs-consultant-what-every-firm-principal-should-know",
+      "destination": "/blog/agency-vs-consultant-law-firm-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/agency-vs-consultant-what-every-firm-principal-should-know/",
+      "destination": "/blog/agency-vs-consultant-law-firm-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/10-questions-to-ask-before-hiring-a-law-firm-marketing-agency",
+      "destination": "/blog/what-to-ask-law-firm-marketing-company/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/10-questions-to-ask-before-hiring-a-law-firm-marketing-agency/",
+      "destination": "/blog/what-to-ask-law-firm-marketing-company/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/30-minute-marketing-audit",
+      "destination": "/blog/30-minute-marketing-audit-agency-dashboard/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/30-minute-marketing-audit/",
+      "destination": "/blog/30-minute-marketing-audit-agency-dashboard/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-blog-strategy-content-that-converts",
+      "destination": "/blog/law-firm-content-marketing-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-blog-strategy-content-that-converts/",
+      "destination": "/blog/law-firm-content-marketing-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-blogging-strategy",
+      "destination": "/blog/law-firm-content-marketing-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-blogging-strategy/",
+      "destination": "/blog/law-firm-content-marketing-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-seo-ranking-drop-recovery",
+      "destination": "/blog/content-decay-law-firm-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-seo-ranking-drop-recovery/",
+      "destination": "/blog/content-decay-law-firm-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/expert-positioning-how-to-become-the-go-to-firm-for-your-niche-in-your-market",
+      "destination": "/blog/niche-law-practice-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/expert-positioning-how-to-become-the-go-to-firm-for-your-niche-in-your-market/",
+      "destination": "/blog/niche-law-practice-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/expert-positioning-how-to-become-the-go-to-firm-for-your-niche-in-your-ma",
+      "destination": "/blog/niche-law-practice-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/expert-positioning-how-to-become-the-go-to-firm-for-your-niche-in-your-ma/",
+      "destination": "/blog/niche-law-practice-content-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hidden-cost-bad-legal-marketing-waste-calculation",
+      "destination": "/blog/law-firm-marketing-waste-calculation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hidden-cost-bad-legal-marketing-waste-calculation/",
+      "destination": "/blog/law-firm-marketing-waste-calculation/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-marketing-agency-problems",
+      "destination": "/blog/7-law-firm-marketing-agency-problems-and-how-to-avoid-them/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/law-firm-marketing-agency-problems/",
+      "destination": "/blog/7-law-firm-marketing-agency-problems-and-how-to-avoid-them/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-seo",
+      "destination": "/services/always-publishing-always-ranking/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-seo/",
+      "destination": "/services/always-publishing-always-ranking/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-seo-guide",
+      "destination": "/services/always-publishing-always-ranking/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-seo-guide/",
+      "destination": "/services/always-publishing-always-ranking/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-for-law-firms",
+      "destination": "/blog/local-seo-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-for-law-firms/",
+      "destination": "/blog/local-seo-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-law-firms",
+      "destination": "/blog/local-seo-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-law-firms/",
+      "destination": "/blog/local-seo-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-metrics",
+      "destination": "/blog/law-firm-marketing-roi-metrics/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-metrics/",
+      "destination": "/blog/law-firm-marketing-roi-metrics/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-budget",
+      "destination": "/blog/law-firm-marketing-budget/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-budget/",
+      "destination": "/blog/law-firm-marketing-budget/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-plan",
+      "destination": "/services/strategic-marketing-for-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-plan/",
+      "destination": "/services/strategic-marketing-for-law-firms/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-digital-marketing",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-digital-marketing/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/legal-marketing",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/legal-marketing/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-website-design",
+      "destination": "/blog/how-to-choose-law-firm-website-design-company/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-website-design/",
+      "destination": "/blog/how-to-choose-law-firm-website-design-company/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-operating-system",
+      "destination": "/insights/law-firm-marketing-operating-system/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-operating-system/",
+      "destination": "/insights/law-firm-marketing-operating-system/",
+      "permanent": true
+    },
+    {
+      "source": "/choose-marketing-partner",
+      "destination": "/insights/choose-marketing-partner/",
+      "permanent": true
+    },
+    {
+      "source": "/choose-marketing-partner/",
+      "destination": "/insights/choose-marketing-partner/",
+      "permanent": true
+    },
+    {
+      "source": "/legal-marketing-kpis",
+      "destination": "/insights/legal-marketing-kpis/",
+      "permanent": true
+    },
+    {
+      "source": "/legal-marketing-kpis/",
+      "destination": "/insights/legal-marketing-kpis/",
+      "permanent": true
+    },
+    {
+      "source": "/intake-system",
+      "destination": "/insights/intake-system/",
+      "permanent": true
+    },
+    {
+      "source": "/intake-system/",
+      "destination": "/insights/intake-system/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-roi-tracking",
+      "destination": "/blog/law-firm-marketing-roi-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-marketing-roi-tracking/",
+      "destination": "/blog/law-firm-marketing-roi-tracking/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-landing-page-optimization",
+      "destination": "/blog/law-firm-landing-page-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/law-firm-landing-page-optimization/",
+      "destination": "/blog/law-firm-landing-page-optimization/",
+      "permanent": true
+    },
+    {
+      "source": "/white-paper-legal-search-2025",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/white-paper-legal-search-2025/",
+      "destination": "/resources/",
+      "permanent": true
+    },
+    {
+      "source": "/frequently-asked-questions",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/frequently-asked-questions/",
+      "destination": "/services/",
       "permanent": true
     }
   ],

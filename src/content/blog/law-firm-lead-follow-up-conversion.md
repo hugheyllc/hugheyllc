@@ -83,7 +83,7 @@ Most firms don't know their contact-to-consult rate. They don't know their consu
 
 That's not enough information to fix anything.
 
-[Conversion tracking beyond basic analytics](/blog/advanced-conversion-tracking-law-firms/) gives you the data points to diagnose exactly where leads are dropping out. Is it between form submission and first contact? Between contact and booked consult? Between consult and signed retainer? Each of those drop points has a different fix, and you can't find the right fix without the right data.
+[Conversion tracking beyond basic analytics](/blog/law-firm-marketing-roi-tracking/) gives you the data points to diagnose exactly where leads are dropping out. Is it between form submission and first contact? Between contact and booked consult? Between consult and signed retainer? Each of those drop points has a different fix, and you can't find the right fix without the right data.
 
 If you don't know where the leaks are, you're just guessing.
 

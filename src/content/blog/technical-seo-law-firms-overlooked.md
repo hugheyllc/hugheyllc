@@ -41,7 +41,7 @@ Common crawlability problems include:
 - **Redirect chains** — A URL that redirects to another URL that redirects again. Every hop costs crawl budget and dilutes link equity.
 - **Canonicalization errors** — Your site serves content at both `http://` and `https://`, or at both `www` and non-`www` versions, with no clear canonical tag telling Google which is authoritative. The result is duplicate content competing against itself.
 
-If you've ever redesigned your law firm's website without properly mapping old URLs to new ones, there's a good chance you're sitting on a graveyard of broken links and lost rankings. The [law firm website redesign SEO preservation](/blog/law-firm-website-redesign-seo-preservation/) issue is one of the most preventable disasters in legal marketing—and one of the most common.
+If you've ever redesigned your law firm's website without properly mapping old URLs to new ones, there's a good chance you're sitting on a graveyard of broken links and lost rankings. The [law firm website redesign SEO preservation](/blog/law-firm-website-launch-checklist/) issue is one of the most preventable disasters in legal marketing—and one of the most common.
 
 ## Schema Markup: The Tactic Almost Nobody Implements Correctly
 
@@ -51,7 +51,7 @@ The right schema implementation can earn you rich results: star ratings in SERPs
 
 The wrong implementation—or no implementation—means you're leaving that visibility on the table while a competitor who actually did the work gets it instead.
 
-If you want the full breakdown on what to implement and how, the [schema markup guide for law firms](/blog/law-firm-schema-markup-implementation/) covers it in detail. The short version: at minimum, you should have `LegalService` or `Attorney` schema on your key pages, `LocalBusiness` schema with accurate NAP data, and `FAQPage` schema where appropriate.
+If you want the full breakdown on what to implement and how, the [schema markup guide for law firms](/blog/law-firm-schema-markup/) covers it in detail. The short version: at minimum, you should have `LegalService` or `Attorney` schema on your key pages, `LocalBusiness` schema with accurate NAP data, and `FAQPage` schema where appropriate.
 
 ## Mobile-First Indexing: Your Desktop Site Is Irrelevant
 
@@ -59,7 +59,7 @@ Google indexes the mobile version of your site. Not the desktop version. The mob
 
 This has been true since 2019. Many law firm websites still behave as though it isn't. Navigation that collapses into an unusable hamburger menu. Text that's technically readable but requires pinching and zooming. CTAs that are impossible to tap on a phone screen.
 
-If your mobile experience is poor, your rankings will reflect it. Period. The [mobile-first indexing guide for law firms](/blog/law-firm-mobile-first-indexing-seo/) gets into the specifics, but the audit starts with pulling up your own site on your phone and asking whether you'd fill out a contact form on it. Most attorneys wouldn't.
+If your mobile experience is poor, your rankings will reflect it. Period. The [mobile-first indexing guide for law firms](/blog/mobile-first-indexing-and-law-firm-websites-is-yours-actuall/) gets into the specifics, but the audit starts with pulling up your own site on your phone and asking whether you'd fill out a contact form on it. Most attorneys wouldn't.
 
 ## Site Architecture and Internal Linking
 
@@ -85,4 +85,4 @@ If you want a clear picture of where your firm's site actually stands, [The SEO 
 
 If your firm is ready to stop guessing about what's holding your rankings back, [get in touch](/contact/). We look at the full picture—technical foundation, content, local presence—and tell you what's actually worth fixing.
 
-*Related: [The Law Firm Website Redesign Trap: How to Keep Your Rankings When You Rebuild](/blog/law-firm-website-redesign-seo-preservation/) | [Schema Markup for Law Firms: The Unsexy Tactic That Actually Moves the Needle](/blog/law-firm-schema-markup-implementation/)*
+*Related: [The Law Firm Website Redesign Trap: How to Keep Your Rankings When You Rebuild](/blog/law-firm-website-launch-checklist/) | [Schema Markup for Law Firms: The Unsexy Tactic That Actually Moves the Needle](/blog/law-firm-schema-markup/)*

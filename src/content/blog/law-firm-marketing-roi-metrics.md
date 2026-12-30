@@ -34,7 +34,7 @@ This is the number your agency probably isn't showing you. Take your total marke
 
 That number tells you what your marketing is worth in the only currency that matters. If you're spending $8,000 a month and retaining two clients from it, your cost per retained client is $4,000. Whether that's good or catastrophic depends entirely on your average case value. For a personal injury firm, that math might work. For a real estate closing practice, it won't.
 
-If you want to go deeper on this calculation, [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/) walks through the full methodology.
+If you want to go deeper on this calculation, [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/) walks through the full methodology.
 
 ### 2. Lead-to-Retained Conversion Rate
 
@@ -74,7 +74,7 @@ If you've never had a proper audit of your tracking setup, [The SEO Audit Every 
 
 ## A Word on Directory Listings
 
-FindLaw, Martindale, Avvo — these platforms generate a lot of leads in the broad sense of the word. They generate far fewer retained clients per dollar spent than most firms realize, and the qualified lead rate is often low. If you're tracking lead volume from directories without tracking retention rate and case value, you may be paying for the appearance of pipeline. The deeper analysis on this is in [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-and-martindale-are-directory-listings-still-worth-it/)
+FindLaw, Martindale, Avvo — these platforms generate a lot of leads in the broad sense of the word. They generate far fewer retained clients per dollar spent than most firms realize, and the qualified lead rate is often low. If you're tracking lead volume from directories without tracking retention rate and case value, you may be paying for the appearance of pipeline. The deeper analysis on this is in [FindLaw and Martindale: Are Directory Listings Still Worth It?](/blog/findlaw-martindale-directory-listings/)
 
 ## What Good Reporting Actually Looks Like
 
@@ -92,4 +92,4 @@ Clicks don't pay overhead. Impressions don't close cases. Page views are not cli
 
 If you want to work through what your current metrics are actually telling you and build a measurement framework that connects to real outcomes, [reach out here](/contact/). We work with law firms that are done guessing.
 
-*Related: [How to Calculate Your True Cost Per Retained Client](/blog/how-to-calculate-your-true-cost-per-retained-client/) | [Why Law Firms Fire Their Marketing Agency (And What to Do Instead)](/blog/why-law-firms-fire-their-marketing-agency/)*
+*Related: [How to Calculate Your True Cost Per Retained Client](/blog/cost-per-retained-client-law-firm/) | [Why Law Firms Fire Their Marketing Agency (And What to Do Instead)](/blog/why-law-firms-fire-marketing-agency/)*

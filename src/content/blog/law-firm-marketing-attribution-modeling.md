@@ -53,7 +53,7 @@ For most law firms, **linear or time-decay attribution** is the right starting p
 
 **Phone call tracking with source attribution.** If a prospect calls your firm, you need to know which channel drove that call. Call tracking platforms assign unique numbers to each marketing source. Without this, every inbound call is a ghost — you know it happened, but not why.
 
-**UTM parameters on every paid and email link.** Every single one. Non-negotiable. If your agency isn't doing this by default, that's a problem worth addressing immediately. [Proper conversion tracking goes well beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/) — UTMs are table stakes, not the finish line.
+**UTM parameters on every paid and email link.** Every single one. Non-negotiable. If your agency isn't doing this by default, that's a problem worth addressing immediately. [Proper conversion tracking goes well beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/) — UTMs are table stakes, not the finish line.
 
 **CRM integration that captures source data at intake.** This is where most firms fall apart. The prospect's source channel needs to travel from their first click all the way through to the matter management system. If your CRM is swallowing that data or your intake team isn't capturing it consistently, the whole model collapses. The way [law firm CRMs often break marketing data](/blog/law-firm-crm-marketing-integration-failure/) is a specific, fixable problem — but you have to know it's happening first.
 
@@ -93,4 +93,4 @@ If you want to build an attribution framework that reflects how your firm actual
 
 ---
 
-*Related: [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/advanced-conversion-tracking-law-firms/) | [PPC Management Mistakes That Drain Law Firm Budgets](/blog/law-firm-ppc-mistakes/)*
+*Related: [Conversion Tracking for Law Firms: Beyond Google Analytics](/blog/law-firm-marketing-roi-tracking/) | [PPC Management Mistakes That Drain Law Firm Budgets](/blog/law-firm-ppc-mistakes/)*
