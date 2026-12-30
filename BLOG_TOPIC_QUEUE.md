@@ -28,7 +28,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 ## Queue
 
 47. Nonprofit and Tax-Exempt Organization Law: Marketing Professional Services to Mission-Driven Clients
-49. Document Automation for Client Communications: Faster Proposals, Engagement Letters and Follow-Ups
 50. Succession and Exit Planning: Transferring Client Relationships and Marketing Assets
 51. Law Firm Marketing Burnout: Why Your Marketing Team Is Leaving (And How to Retain Them)
 
@@ -105,6 +104,7 @@ Topics from the July 8 queue that have a live post:
 - #45 Compensation for Law Firm Marketing Staff: Salary Benchmarks and Incentive Structures (law-firm-marketing-staff-compensation, Dec 21)
 - #46 TikTok and Short-Form Video for Law Firms: Reaching Younger Clients Without Hurting Your Brand (tiktok-marketing-for-law-firms, Dec 23)
 - #48 Marketing Compliance Training for Attorneys and Staff: Ethics Rules for Business Development (law-firm-marketing-ethics-training, Dec 28)
+- #49 Document Automation for Client Communications: Faster Proposals, Engagement Letters and Follow-Ups (law-firm-document-automation, Dec 30)
 
 ## Retired (Do Not Write)
 
