@@ -56,7 +56,7 @@ The strongest transitions treat the successor's introduction to clients as a mul
 4. **Plan the client conversations.** Give the senior lawyer a short, consistent explanation of the transition and why the successor is a good fit, so clients hear the same message in every meeting.
 5. **Follow up after the transition.** A check-in call from the successor a few months later shows the relationship continued.
 
-The [client retention strategies](/blog/client-retention-strategies-law-firms/) that keep clients returning in ordinary years are the same ones that keep them through a transition. Firms with a regular client newsletter or check-in rhythm already have a channel to introduce the successor. The guide to [email marketing for law firms](/blog/law-firm-email-marketing/) covers how to build that channel.
+The [client retention strategies](/blog/client-retention-strategies-law-firms/) that keep clients returning in ordinary years are the same ones that keep them through a transition. Firms with a regular client newsletter or check-in rhythm already have a channel to introduce the successor.
 
 ## How Should Referral Source Relationships Be Handed Off?
 
@@ -76,7 +76,7 @@ Marketing assets that carry a departing lawyer's name need a deliberate decision
 
 **The website.** Keep the departing lawyer's bio page live, updated to reflect retirement or transition, rather than deleting it. That page may carry backlinks and search traffic for the lawyer's name. Strengthen the successor's bio at the same time; [attorney bio pages that convert](/blog/attorney-bio-pages-that-convert/) explains what prospects look for.
 
-**Reviews and profiles.** Reviews on the firm's own profiles are tied to the firm's listing, but reviews that praise a specific lawyer lose relevance over time. A steady [review strategy](/blog/law-firm-review-strategy/) that includes the successor's clients rebuilds that social proof. Individual lawyer profiles on directories and platforms should be updated, not abandoned, so old listings do not mislead prospects.
+**Reviews and profiles.** Reviews on the firm's own profiles are tied to the firm's listing, but reviews that praise a specific lawyer lose relevance over time. A steady review strategy that includes the successor's clients rebuilds that social proof. Individual lawyer profiles on directories and platforms should be updated, not abandoned, so old listings do not mislead prospects.
 
 Every new announcement, web page and ad about the transition is still lawyer advertising. Florida firms should review the [Florida Bar advertising rules](/blog/florida-bar-law-firm-advertising-rules/) before describing the successor's experience or the combined practice.
 
