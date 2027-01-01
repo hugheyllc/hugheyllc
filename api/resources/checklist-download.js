@@ -141,7 +141,7 @@ export default async function handler(req, res) {
     const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
     const storeLeadPromise = SUPABASE_KEY ? fetch(`${SUPABASE_URL}/rest/v1/hugheyllc_leads`, {
       method: 'POST',
-      headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      headers: { apikey: SUPABASE_KEY, ...(SUPABASE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${SUPABASE_KEY}` }), 'Content-Type': 'application/json', Prefer: 'return=minimal' },
       body: JSON.stringify({ name, email, source: 'marketing-audit-checklist' })
     }).catch(e => console.error('DB store failed:', e)) : Promise.resolve();
 
