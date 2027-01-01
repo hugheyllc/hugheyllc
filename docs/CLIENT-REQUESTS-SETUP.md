@@ -34,7 +34,7 @@ Add these to **Vercel Project Settings → Environment Variables**:
 | `SUPABASE_URL` | Your Supabase project URL | `https://xxxx.supabase.co` |
 | `SUPABASE_SERVICE_ROLE_KEY` | Service role key (NOT anon key) | `eyJ...` |
 | `RESEND_API_KEY` | Already configured | *(existing)* |
-| `CLIENT_PORTAL_PASSWORD` | Portal access code | `hughey2025` |
+| `CLIENT_PORTAL_PASSWORD` | Portal access code (required, no default) | a long random password |
 
 ### Where to find Supabase keys:
 **Supabase Dashboard → Settings → API**
@@ -45,7 +45,7 @@ Add these to **Vercel Project Settings → Environment Variables**:
 
 ## 3. Portal Password
 
-Default password: `hughey2025`
+There is no default password. The portal refuses every request until `CLIENT_PORTAL_PASSWORD` is set.
 
 To change it, update the `CLIENT_PORTAL_PASSWORD` environment variable in Vercel.
 The same password is used for both the form and dashboard.

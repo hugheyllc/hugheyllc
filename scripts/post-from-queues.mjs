@@ -81,7 +81,7 @@ async function countPosted(platform) {
   const res = await fetch(url, {
     headers: {
       apikey: process.env.SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`,
+      ...(process.env.SUPABASE_SERVICE_ROLE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}` }),
       Prefer: 'count=exact',
       'Range-Unit': 'items',
       Range: '0-0',
@@ -99,7 +99,7 @@ async function recordPost(platform, content, externalId) {
     method: 'POST',
     headers: {
       apikey: process.env.SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}`,
+      ...(process.env.SUPABASE_SERVICE_ROLE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${process.env.SUPABASE_SERVICE_ROLE_KEY}` }),
       'Content-Type': 'application/json',
       Prefer: 'return=minimal',
     },

@@ -1,18 +1,18 @@
 import { Resend } from 'resend';
 
-const VALID_PASSWORD = process.env.CLIENT_PORTAL_PASSWORD || 'hughey2025';
+const VALID_PASSWORD = process.env.CLIENT_PORTAL_PASSWORD;
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://joyahdqniiqjmcmqjlue.supabase.co';
 const SUPABASE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
 
 function checkAuth(password) {
-  return password === VALID_PASSWORD;
+  return Boolean(VALID_PASSWORD) && password === VALID_PASSWORD;
 }
 
 async function supabaseFetch(path, options = {}) {
   const url = `${SUPABASE_URL}/rest/v1/${path}`;
   const headers = {
     'apikey': SUPABASE_KEY,
-    'Authorization': `Bearer ${SUPABASE_KEY}`,
+    ...(SUPABASE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${SUPABASE_KEY}` }),
     ...options.headers,
   };
   return fetch(url, { ...options, headers });
@@ -29,6 +29,11 @@ export default async function handler(req, res) {
 
   if (req.method === 'OPTIONS') {
     return res.status(200).end();
+  }
+
+  if (!VALID_PASSWORD) {
+    console.error('CLIENT_PORTAL_PASSWORD not set');
+    return res.status(500).json({ error: 'Server configuration error' });
   }
 
   // Auth check
@@ -112,13 +117,13 @@ export default async function handler(req, res) {
       let query = 'select=*&order=created_at.desc';
 
       if (id) {
-        query = `select=*&id=eq.${id}`;
+        query = `select=*&id=eq.${encodeURIComponent(id)}`;
       } else {
         if (status && status !== 'all') {
-          query += `&status=eq.${status}`;
+          query += `&status=eq.${encodeURIComponent(status)}`;
         }
         if (priority && priority !== 'all') {
-          query += `&priority=eq.${priority}`;
+          query += `&priority=eq.${encodeURIComponent(priority)}`;
         }
         if (search) {
           const s = encodeURIComponent(search);

@@ -39,7 +39,7 @@ function fetchJSON(url, opts = {}) {
     ...opts,
     headers: {
       apikey: SUPABASE_KEY,
-      Authorization: `Bearer ${SUPABASE_KEY}`,
+      ...(SUPABASE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${SUPABASE_KEY}` }),
       'Content-Type': 'application/json',
       ...opts.headers,
     },

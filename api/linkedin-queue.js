@@ -12,7 +12,7 @@ async function countPosted(platform) {
   const res = await fetch(url, {
     headers: {
       apikey: SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`,
+      ...(SUPABASE_SERVICE_ROLE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }),
       Prefer: 'count=exact',
       'Range-Unit': 'items',
       Range: '0-0',
@@ -30,7 +30,7 @@ async function recordPost(platform, content, externalId) {
     method: 'POST',
     headers: {
       apikey: SUPABASE_SERVICE_ROLE_KEY,
-      Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}`,
+      ...(SUPABASE_SERVICE_ROLE_KEY?.startsWith('eyJ') && { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }),
       'Content-Type': 'application/json',
       Prefer: 'return=minimal',
     },

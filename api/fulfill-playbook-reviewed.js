@@ -150,7 +150,7 @@ export default async function handler(req, res) {
           method: 'POST',
           headers: {
             apikey: supabaseKey,
-            Authorization: `Bearer ${supabaseKey}`,
+            ...(supabaseKey?.startsWith('eyJ') && { Authorization: `Bearer ${supabaseKey}` }),
             'Content-Type': 'application/json',
             Prefer: 'return=minimal',
           },

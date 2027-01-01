@@ -228,9 +228,11 @@ Return ONLY the complete markdown file including frontmatter. Start with ---`;
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: |
+          # sb_secret_ keys go on apikey only; legacy eyJ keys also need Authorization
+          AUTH=(); case "$SUPABASE_SERVICE_ROLE_KEY" in eyJ*) AUTH=(-H "Authorization: Bearer ${SUPABASE_SERVICE_ROLE_KEY}");; esac
           curl -s -X POST "https://joyahdqniiqjmcmqjlue.supabase.co/rest/v1/cron_heartbeats" \
             -H "apikey: ${SUPABASE_SERVICE_ROLE_KEY}" \
-            -H "Authorization: Bearer ${SUPABASE_SERVICE_ROLE_KEY}" \
+            "${AUTH[@]}" \
             -H "Content-Type: application/json" \
             -d "{\"job_id\":\"hugheyllc-daily-blog\",\"status\":\"ok\"}"
 
@@ -239,8 +241,10 @@ Return ONLY the complete markdown file including frontmatter. Start with ---`;
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: |
+          # sb_secret_ keys go on apikey only; legacy eyJ keys also need Authorization
+          AUTH=(); case "$SUPABASE_SERVICE_ROLE_KEY" in eyJ*) AUTH=(-H "Authorization: Bearer ${SUPABASE_SERVICE_ROLE_KEY}");; esac
           curl -s -X POST "https://joyahdqniiqjmcmqjlue.supabase.co/rest/v1/cron_heartbeats" \
             -H "apikey: ${SUPABASE_SERVICE_ROLE_KEY}" \
-            -H "Authorization: Bearer ${SUPABASE_SERVICE_ROLE_KEY}" \
+            "${AUTH[@]}" \
             -H "Content-Type: application/json" \
             -d "{\"job_id\":\"hugheyllc-daily-blog\",\"status\":\"error\",\"detail\":\"GitHub Actions job failed\"}"
