@@ -27,7 +27,6 @@ Thematic saturation (do not add new topics here): agency vs. consultant, local S
 
 ## Queue
 
-50. Succession and Exit Planning: Transferring Client Relationships and Marketing Assets
 51. Law Firm Marketing Burnout: Why Your Marketing Team Is Leaving (And How to Retain Them)
 
 ## Published From Queue
@@ -105,6 +104,7 @@ Topics from the July 8 queue that have a live post:
 - #47 Nonprofit and Tax-Exempt Organization Law: Marketing Professional Services to Mission-Driven Clients (nonprofit-law-firm-marketing, Dec 25)
 - #48 Marketing Compliance Training for Attorneys and Staff: Ethics Rules for Business Development (law-firm-marketing-ethics-training, Dec 28)
 - #49 Document Automation for Client Communications: Faster Proposals, Engagement Letters and Follow-Ups (law-firm-document-automation, Dec 30)
+- #50 Succession and Exit Planning: Transferring Client Relationships and Marketing Assets (law-firm-succession-planning, Jan 1)
 
 ## Retired (Do Not Write)
 
